@@ -1,0 +1,44 @@
+[
+  {
+    "id": "w1",
+    "triggerAtMs": 8000,
+    "spawns": [
+      {
+        "enemyId": "bandit",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w2",
+    "triggerAtMs": 25000,
+    "spawns": [
+      {
+        "enemyId": "bandit",
+        "row": 1,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "bandit",
+        "row": 3,
+        "count": 3,
+        "intervalMs": 1870
+      }
+    ]
+  },
+  {
+    "id": "w3",
+    "triggerAtMs": 50000,
+    "spawns": [
+      {
+        "enemyId": "bandit",
+        "row": 2,
+        "count": 4,
+        "intervalMs": 2244
+      }
+    ]
+  }
+]

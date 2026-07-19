@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 2500, "spawns": [{ "enemyId": "mirror_phantom", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "possessor", "row": 1, "count": 2, "intervalMs": 600 }, { "enemyId": "possessor", "row": 3, "count": 2, "intervalMs": 600 }]},
+  { "id": "w2", "triggerAtMs": 22000, "spawns": [{ "enemyId": "time_rewinder", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 0, "count": 4, "intervalMs": 500 }]},
+  { "id": "w3", "triggerAtMs": 55000, "spawns": [{ "enemyId": "possessor", "row": 2, "count": 3, "intervalMs": 500 }, { "enemyId": "mirror_phantom", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "mirror_phantom", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 90000, "spawns": [{ "enemyId": "time_rewinder", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "elite_guard", "row": 2, "count": 3, "intervalMs": 600 }, { "enemyId": "possessor", "row": 2, "count": 2, "intervalMs": 1500 }]},
+  { "id": "w5", "triggerAtMs": 130000, "spawns": [{ "enemyId": "mirror_phantom", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "siege_ram", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "time_rewinder", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w6", "triggerAtMs": 168000, "spawns": [{ "enemyId": "possessor", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "possessor", "row": 4, "count": 3, "intervalMs": 400 }, { "enemyId": "mirror_phantom", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w7", "triggerAtMs": 205000, "spawns": [{ "enemyId": "time_rewinder", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "war_elephant", "row": 1, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_phantom", "row": 2, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w8", "triggerAtMs": 245000, "spawns": [{ "enemyId": "possessor", "row": 0, "count": 4, "intervalMs": 300 }, { "enemyId": "time_rewinder", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "possessor", "row": 4, "count": 4, "intervalMs": 300 }]}
+]

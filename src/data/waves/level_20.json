@@ -1,0 +1,29 @@
+[
+  { "id": "w1", "triggerAtMs": 2500, "spawns": [{ "enemyId": "wolf_runner", "row": 2, "count": 8, "intervalMs": 500 }] },
+  { "id": "w2", "triggerAtMs": 15000, "spawns": [
+    { "enemyId": "hornet_swarm", "row": 0, "count": 10, "intervalMs": 400 },
+    { "enemyId": "hornet_swarm", "row": 4, "count": 10, "intervalMs": 400 }
+  ]},
+  { "id": "w3", "triggerAtMs": 38000, "spawns": [
+    { "enemyId": "raider", "row": 1, "count": 5, "intervalMs": 700 },
+    { "enemyId": "dart_thrower", "row": 3, "count": 5, "intervalMs": 700 }
+  ]},
+  { "id": "w4", "triggerAtMs": 65000, "spawns": [{ "enemyId": "wolf_runner", "row": 0, "count": 6, "intervalMs": 450 }, { "enemyId": "wolf_runner", "row": 2, "count": 6, "intervalMs": 450 }, { "enemyId": "wolf_runner", "row": 4, "count": 6, "intervalMs": 450 }] },
+  { "id": "w5", "triggerAtMs": 95000, "spawns": [{ "enemyId": "assassin", "row": 1, "count": 4, "intervalMs": 800 }, { "enemyId": "assassin", "row": 3, "count": 4, "intervalMs": 800 }] },
+  { "id": "w6", "triggerAtMs": 125000, "spawns": [{ "enemyId": "hornet_swarm", "row": 2, "count": 14, "intervalMs": 350 }] },
+  { "id": "w7", "triggerAtMs": 155000, "spawns": [
+    { "enemyId": "brutish_raider", "row": 0, "count": 4, "intervalMs": 600 },
+    { "enemyId": "wolf_runner", "row": 2, "count": 8, "intervalMs": 500 },
+    { "enemyId": "brutish_raider", "row": 4, "count": 4, "intervalMs": 600 }
+  ]},
+  { "id": "w8", "triggerAtMs": 190000, "spawns": [
+    { "enemyId": "dart_thrower", "row": 1, "count": 6, "intervalMs": 550 },
+    { "enemyId": "dart_thrower", "row": 3, "count": 6, "intervalMs": 550 },
+    { "enemyId": "berserker", "row": 2, "count": 4, "intervalMs": 900 }
+  ]},
+  { "id": "w9", "triggerAtMs": 215000, "spawns": [
+    { "enemyId": "wolf_runner", "row": 0, "count": 8, "intervalMs": 400 },
+    { "enemyId": "hornet_swarm", "row": 2, "count": 12, "intervalMs": 350 },
+    { "enemyId": "wolf_runner", "row": 4, "count": 8, "intervalMs": 400 }
+  ]}
+]

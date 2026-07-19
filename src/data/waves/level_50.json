@@ -1,0 +1,13 @@
+[
+  { "id": "w1", "triggerAtMs": 12000, "spawns": [{ "enemyId": "jiu_ding", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w2", "triggerAtMs": 35000, "spawns": [{ "enemyId": "qin_shihuang", "row": 1, "count": 1, "intervalMs": 0 }]},
+  { "id": "w3", "triggerAtMs": 65000, "spawns": [{ "enemyId": "chi_you", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "death_reaper", "row": 0, "count": 2, "intervalMs": 3000 }, { "enemyId": "death_reaper", "row": 4, "count": 2, "intervalMs": 3000 }]},
+  { "id": "w4", "triggerAtMs": 100000, "spawns": [{ "enemyId": "time_freezer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "blood_moon", "row": 1, "count": 2, "intervalMs": 1500 }, { "enemyId": "sun_crow", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w5", "triggerAtMs": 138000, "spawns": [{ "enemyId": "asura_king", "row": 0, "count": 2, "intervalMs": 1500 }, { "enemyId": "iron_guardian", "row": 2, "count": 3, "intervalMs": 800 }, { "enemyId": "asura_king", "row": 4, "count": 2, "intervalMs": 1500 }]},
+  { "id": "w6", "triggerAtMs": 175000, "spawns": [{ "enemyId": "void_stalker", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "void_stalker", "row": 4, "count": 3, "intervalMs": 400 }]},
+  { "id": "w7", "triggerAtMs": 210000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 3, "intervalMs": 0 }, { "enemyId": "curse_shaman", "row": 0, "count": 4, "intervalMs": 400 }, { "enemyId": "inflator", "row": 2, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w8", "triggerAtMs": 245000, "spawns": [{ "enemyId": "qin_shihuang", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w9", "triggerAtMs": 270000, "spawns": [{ "enemyId": "siege_ram", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "burn_demon", "row": 2, "count": 5, "intervalMs": 300 }, { "enemyId": "siege_ram", "row": 4, "count": 2, "intervalMs": 0 }]},
+  { "id": "w10", "triggerAtMs": 295000, "spawns": [{ "enemyId": "chi_you", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "time_freezer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "chi_you", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w11", "triggerAtMs": 318000, "spawns": [{ "enemyId": "jiu_ding", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "qin_shihuang", "row": 2, "count": 1, "intervalMs": 5000 }]}
+]

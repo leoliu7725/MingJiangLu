@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [{ "enemyId": "flood_god", "row": 2, "count": 2, "intervalMs": 1000 }, { "enemyId": "bandit", "row": 1, "count": 5, "intervalMs": 400 }]},
+  { "id": "w2", "triggerAtMs": 25000, "spawns": [{ "enemyId": "static_beast", "row": 1, "count": 2, "intervalMs": 0 }, { "enemyId": "static_beast", "row": 3, "count": 2, "intervalMs": 0 }, { "enemyId": "raider", "row": 2, "count": 6, "intervalMs": 400 }]},
+  { "id": "w3", "triggerAtMs": 55000, "spawns": [{ "enemyId": "burn_demon", "row": 2, "count": 2, "intervalMs": 800 }, { "enemyId": "frost_imp", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "frost_imp", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 88000, "spawns": [{ "enemyId": "flood_god", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "flood_god", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 600 }]},
+  { "id": "w5", "triggerAtMs": 122000, "spawns": [{ "enemyId": "static_beast", "row": 2, "count": 3, "intervalMs": 500 }, { "enemyId": "burn_demon", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "siege_ram", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w6", "triggerAtMs": 158000, "spawns": [{ "enemyId": "frost_imp", "row": 2, "count": 2, "intervalMs": 1000 }, { "enemyId": "flood_god", "row": 1, "count": 2, "intervalMs": 600 }, { "enemyId": "burn_demon", "row": 3, "count": 3, "intervalMs": 600 }]},
+  { "id": "w7", "triggerAtMs": 195000, "spawns": [{ "enemyId": "static_beast", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "frost_imp", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "burn_demon", "row": 4, "count": 3, "intervalMs": 400 }]},
+  { "id": "w8", "triggerAtMs": 230000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "flood_god", "row": 0, "count": 3, "intervalMs": 500 }, { "enemyId": "static_beast", "row": 2, "count": 2, "intervalMs": 0 }]}
+]

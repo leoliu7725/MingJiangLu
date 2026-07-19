@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [{ "enemyId": "shadow_blade", "row": 2, "count": 3, "intervalMs": 600 }, { "enemyId": "void_gate", "row": 1, "count": 1, "intervalMs": 0 }]},
+  { "id": "w2", "triggerAtMs": 25000, "spawns": [{ "enemyId": "thunder_god", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "raider", "row": 0, "count": 5, "intervalMs": 400 }, { "enemyId": "raider", "row": 4, "count": 5, "intervalMs": 400 }]},
+  { "id": "w3", "triggerAtMs": 55000, "spawns": [{ "enemyId": "shadow_blade", "row": 1, "count": 2, "intervalMs": 0 }, { "enemyId": "shadow_blade", "row": 3, "count": 2, "intervalMs": 0 }, { "enemyId": "void_gate", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 88000, "spawns": [{ "enemyId": "thunder_god", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "thunder_god", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 500 }]},
+  { "id": "w5", "triggerAtMs": 125000, "spawns": [{ "enemyId": "shadow_blade", "row": 2, "count": 4, "intervalMs": 400 }, { "enemyId": "void_gate", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "void_gate", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w6", "triggerAtMs": 160000, "spawns": [{ "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "thunder_god", "row": 2, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w7", "triggerAtMs": 200000, "spawns": [{ "enemyId": "shadow_blade", "row": 0, "count": 3, "intervalMs": 300 }, { "enemyId": "void_gate", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "war_elephant", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w8", "triggerAtMs": 240000, "spawns": [{ "enemyId": "thunder_god", "row": 0, "count": 2, "intervalMs": 1000 }, { "enemyId": "thunder_god", "row": 4, "count": 2, "intervalMs": 1000 }, { "enemyId": "shadow_blade", "row": 2, "count": 5, "intervalMs": 300 }]}
+]

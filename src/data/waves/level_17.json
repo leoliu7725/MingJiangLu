@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "triggerAtMs": 4000, "spawns": [{ "enemyId": "agitator", "row": 2, "count": 1, "intervalMs": 0 }] },
+  { "id": "w2", "triggerAtMs": 18000, "spawns": [{ "enemyId": "shield_wall", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "plague_shaman", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w3", "triggerAtMs": 38000, "spawns": [{ "enemyId": "berserker", "row": 2, "count": 3, "intervalMs": 2500 }] },
+  { "id": "w4", "triggerAtMs": 60000, "spawns": [{ "enemyId": "agitator", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "agitator", "row": 4, "count": 1, "intervalMs": 0 }] },
+  { "id": "w5", "triggerAtMs": 85000, "spawns": [{ "enemyId": "formation_blocker", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "siege_ram", "row": 2, "count": 1, "intervalMs": 3000 }] },
+  { "id": "w6", "triggerAtMs": 110000, "spawns": [{ "enemyId": "linked_cavalry", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "linked_cavalry", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w7", "triggerAtMs": 135000, "spawns": [{ "enemyId": "stealth_scout", "row": 0, "count": 2, "intervalMs": 1500 }, { "enemyId": "grappler", "row": 4, "count": 2, "intervalMs": 1500 }] },
+  { "id": "w8", "triggerAtMs": 160000, "spawns": [{ "enemyId": "agitator", "row": 2, "count": 2, "intervalMs": 3000 }] },
+  { "id": "w9", "triggerAtMs": 185000, "spawns": [{ "enemyId": "death_detonator", "row": 1, "count": 2, "intervalMs": 2500 }, { "enemyId": "scavenger", "row": 3, "count": 2, "intervalMs": 2500 }] }
+]

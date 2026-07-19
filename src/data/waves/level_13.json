@@ -1,0 +1,9 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "formation_blocker", "row": 2, "count": 1, "intervalMs": 0 }] },
+  { "id": "w2", "triggerAtMs": 22000, "spawns": [{ "enemyId": "bandit", "row": 2, "count": 3, "intervalMs": 2000 }] },
+  { "id": "w3", "triggerAtMs": 45000, "spawns": [{ "enemyId": "siege_ram", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_blocker", "row": 3, "count": 1, "intervalMs": 5000 }] },
+  { "id": "w4", "triggerAtMs": 70000, "spawns": [{ "enemyId": "armored", "row": 2, "count": 2, "intervalMs": 3500 }] },
+  { "id": "w5", "triggerAtMs": 95000, "spawns": [{ "enemyId": "formation_blocker", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "elite_guard", "row": 2, "count": 2, "intervalMs": 2500 }] },
+  { "id": "w6", "triggerAtMs": 125000, "spawns": [{ "enemyId": "siege_ram", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_blocker", "row": 4, "count": 1, "intervalMs": 0 }] },
+  { "id": "w7", "triggerAtMs": 155000, "spawns": [{ "enemyId": "formation_blocker", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_blocker", "row": 3, "count": 1, "intervalMs": 3000 }] }
+]

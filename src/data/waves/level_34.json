@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 2500, "spawns": [{ "enemyId": "dark_suppressor", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "void_spirit", "row": 1, "count": 3, "intervalMs": 500 }, { "enemyId": "void_spirit", "row": 3, "count": 3, "intervalMs": 500 }]},
+  { "id": "w2", "triggerAtMs": 22000, "spawns": [{ "enemyId": "mirror_shield", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "mirror_shield", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "web_spider", "row": 2, "count": 2, "intervalMs": 800 }]},
+  { "id": "w3", "triggerAtMs": 52000, "spawns": [{ "enemyId": "dark_suppressor", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "elite_guard", "row": 2, "count": 4, "intervalMs": 500 }, { "enemyId": "dark_suppressor", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 85000, "spawns": [{ "enemyId": "void_spirit", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "web_spider", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_shield", "row": 2, "count": 1, "intervalMs": 2000 }]},
+  { "id": "w5", "triggerAtMs": 120000, "spawns": [{ "enemyId": "magnet_drake", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "dark_suppressor", "row": 2, "count": 1, "intervalMs": 3000 }]},
+  { "id": "w6", "triggerAtMs": 158000, "spawns": [{ "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "void_spirit", "row": 1, "count": 4, "intervalMs": 300 }, { "enemyId": "web_spider", "row": 1, "count": 2, "intervalMs": 1000 }]},
+  { "id": "w7", "triggerAtMs": 195000, "spawns": [{ "enemyId": "mirror_shield", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_shield", "row": 4, "count": 2, "intervalMs": 0 }, { "enemyId": "dark_suppressor", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w8", "triggerAtMs": 230000, "spawns": [{ "enemyId": "magnet_drake", "row": 0, "count": 2, "intervalMs": 1000 }, { "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "magnet_drake", "row": 4, "count": 2, "intervalMs": 1000 }]}
+]

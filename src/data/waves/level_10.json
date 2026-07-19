@@ -1,0 +1,176 @@
+[
+  {
+    "id": "w1",
+    "triggerAtMs": 4000,
+    "spawns": [
+      {
+        "enemyId": "bandit",
+        "row": 2,
+        "count": 4,
+        "intervalMs": 1496
+      }
+    ]
+  },
+  {
+    "id": "w2",
+    "triggerAtMs": 16000,
+    "spawns": [
+      {
+        "enemyId": "elite_guard",
+        "row": 1,
+        "count": 4,
+        "intervalMs": 1870
+      }
+    ]
+  },
+  {
+    "id": "w3",
+    "triggerAtMs": 32000,
+    "spawns": [
+      {
+        "enemyId": "berserker",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "berserker",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "berserker",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w4",
+    "triggerAtMs": 50000,
+    "spawns": [
+      {
+        "enemyId": "armored",
+        "row": 1,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "armored",
+        "row": 3,
+        "count": 3,
+        "intervalMs": 2244
+      }
+    ]
+  },
+  {
+    "id": "w5",
+    "triggerAtMs": 70000,
+    "spawns": [
+      {
+        "enemyId": "swarm",
+        "row": 0,
+        "count": 6,
+        "intervalMs": 598
+      },
+      {
+        "enemyId": "swarm",
+        "row": 4,
+        "count": 6,
+        "intervalMs": 598
+      }
+    ]
+  },
+  {
+    "id": "w6",
+    "triggerAtMs": 92000,
+    "spawns": [
+      {
+        "enemyId": "elite_guard",
+        "row": 2,
+        "count": 5,
+        "intervalMs": 1496
+      }
+    ]
+  },
+  {
+    "id": "w7",
+    "triggerAtMs": 115000,
+    "spawns": [
+      {
+        "enemyId": "raider",
+        "row": 1,
+        "count": 4,
+        "intervalMs": 748
+      },
+      {
+        "enemyId": "raider",
+        "row": 3,
+        "count": 4,
+        "intervalMs": 748
+      }
+    ]
+  },
+  {
+    "id": "w8",
+    "triggerAtMs": 135000,
+    "spawns": [
+      {
+        "enemyId": "armored",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "armored",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "armored",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 1870
+      }
+    ]
+  },
+  {
+    "id": "w9",
+    "triggerAtMs": 155000,
+    "spawns": [
+      {
+        "enemyId": "berserker",
+        "row": 1,
+        "count": 4,
+        "intervalMs": 1496
+      },
+      {
+        "enemyId": "elite_guard",
+        "row": 3,
+        "count": 4,
+        "intervalMs": 1496
+      }
+    ]
+  },
+  {
+    "id": "w10",
+    "triggerAtMs": 170000,
+    "spawns": [
+      {
+        "enemyId": "armored",
+        "row": 2,
+        "count": 4,
+        "intervalMs": 2244
+      },
+      {
+        "enemyId": "berserker",
+        "row": 2,
+        "count": 4,
+        "intervalMs": 2244
+      }
+    ]
+  }
+]

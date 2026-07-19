@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [{ "enemyId": "inflator", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_sealer", "row": 2, "count": 1, "intervalMs": 3000 }, { "enemyId": "bandit", "row": 1, "count": 6, "intervalMs": 400 }]},
+  { "id": "w2", "triggerAtMs": 25000, "spawns": [{ "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "raider", "row": 0, "count": 6, "intervalMs": 400 }, { "enemyId": "raider", "row": 4, "count": 6, "intervalMs": 400 }]},
+  { "id": "w3", "triggerAtMs": 58000, "spawns": [{ "enemyId": "inflator", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_sealer", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_sealer", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 92000, "spawns": [{ "enemyId": "mist_dragon", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "mist_dragon", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 500 }]},
+  { "id": "w5", "triggerAtMs": 128000, "spawns": [{ "enemyId": "inflator", "row": 2, "count": 2, "intervalMs": 2000 }, { "enemyId": "formation_sealer", "row": 1, "count": 2, "intervalMs": 600 }, { "enemyId": "siege_ram", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w6", "triggerAtMs": 165000, "spawns": [{ "enemyId": "mist_dragon", "row": 2, "count": 2, "intervalMs": 2000 }, { "enemyId": "inflator", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "war_elephant", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w7", "triggerAtMs": 205000, "spawns": [{ "enemyId": "formation_sealer", "row": 0, "count": 3, "intervalMs": 500 }, { "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "inflator", "row": 4, "count": 2, "intervalMs": 1000 }]},
+  { "id": "w8", "triggerAtMs": 245000, "spawns": [{ "enemyId": "mist_dragon", "row": 0, "count": 2, "intervalMs": 500 }, { "enemyId": "formation_sealer", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "mist_dragon", "row": 4, "count": 2, "intervalMs": 500 }, { "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 3000 }]}
+]

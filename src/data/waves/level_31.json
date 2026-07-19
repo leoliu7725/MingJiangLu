@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [{ "enemyId": "gold_devourer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "bandit", "row": 1, "count": 5, "intervalMs": 400 }, { "enemyId": "bandit", "row": 3, "count": 5, "intervalMs": 400 }]},
+  { "id": "w2", "triggerAtMs": 25000, "spawns": [{ "enemyId": "bankrupt", "row": 1, "count": 2, "intervalMs": 600 }, { "enemyId": "bankrupt", "row": 3, "count": 2, "intervalMs": 600 }]},
+  { "id": "w3", "triggerAtMs": 50000, "spawns": [{ "enemyId": "gold_devourer", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "fund_sealer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "gold_devourer", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 80000, "spawns": [{ "enemyId": "raider", "row": 2, "count": 6, "intervalMs": 350 }, { "enemyId": "bankrupt", "row": 0, "count": 3, "intervalMs": 500 }]},
+  { "id": "w5", "triggerAtMs": 115000, "spawns": [{ "enemyId": "gold_devourer", "row": 2, "count": 2, "intervalMs": 1000 }, { "enemyId": "fund_sealer", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "fund_sealer", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w6", "triggerAtMs": 150000, "spawns": [{ "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "bankrupt", "row": 0, "count": 4, "intervalMs": 400 }]},
+  { "id": "w7", "triggerAtMs": 185000, "spawns": [{ "enemyId": "gold_devourer", "row": 0, "count": 2, "intervalMs": 500 }, { "enemyId": "fund_sealer", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "gold_devourer", "row": 4, "count": 2, "intervalMs": 500 }]},
+  { "id": "w8", "triggerAtMs": 220000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "bankrupt", "row": 1, "count": 3, "intervalMs": 0 }, { "enemyId": "bankrupt", "row": 3, "count": 3, "intervalMs": 0 }]}
+]

@@ -1,0 +1,9 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "plague_shaman", "row": 2, "count": 1, "intervalMs": 0 }] },
+  { "id": "w2", "triggerAtMs": 20000, "spawns": [{ "enemyId": "bandit", "row": 1, "count": 2, "intervalMs": 2500 }, { "enemyId": "shield_wall", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w3", "triggerAtMs": 45000, "spawns": [{ "enemyId": "plague_shaman", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "plague_shaman", "row": 4, "count": 1, "intervalMs": 0 }] },
+  { "id": "w4", "triggerAtMs": 70000, "spawns": [{ "enemyId": "shield_wall", "row": 2, "count": 2, "intervalMs": 4000 }] },
+  { "id": "w5", "triggerAtMs": 95000, "spawns": [{ "enemyId": "armored", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w6", "triggerAtMs": 120000, "spawns": [{ "enemyId": "plague_shaman", "row": 2, "count": 2, "intervalMs": 3500 }] },
+  { "id": "w7", "triggerAtMs": 150000, "spawns": [{ "enemyId": "shield_wall", "row": 2, "count": 2, "intervalMs": 3500 }, { "enemyId": "swarm", "row": 2, "count": 4, "intervalMs": 1200 }] }
+]

@@ -1,0 +1,647 @@
+import type {
+  EnemyDef,
+  GameData,
+  HeroDef,
+  LevelDef,
+  WaveConfig,
+  WeaponDef,
+} from '../core/types.ts';
+
+import heroesJson from './heroes.json';
+import enemiesJson from './enemies.json';
+import levelsJson from './levels.json';
+import weaponsJson from './weapons.json';
+import wavesLevel1 from './waves/level_1.json';
+import wavesLevel2 from './waves/level_2.json';
+import wavesLevel3 from './waves/level_3.json';
+import wavesLevel4 from './waves/level_4.json';
+import wavesLevel5 from './waves/level_5.json';
+import wavesLevel6 from './waves/level_6.json';
+import wavesLevel7 from './waves/level_7.json';
+import wavesLevel8 from './waves/level_8.json';
+import wavesLevel9 from './waves/level_9.json';
+import wavesLevel10 from './waves/level_10.json';
+import wavesLevel11 from './waves/level_11.json';
+import wavesLevel12 from './waves/level_12.json';
+import wavesLevel13 from './waves/level_13.json';
+import wavesLevel14 from './waves/level_14.json';
+import wavesLevel15 from './waves/level_15.json';
+import wavesLevel16 from './waves/level_16.json';
+import wavesLevel17 from './waves/level_17.json';
+import wavesLevel18 from './waves/level_18.json';
+import wavesLevel19 from './waves/level_19.json';
+import wavesLevel20 from './waves/level_20.json';
+import wavesLevel21 from './waves/level_21.json';
+import wavesLevel22 from './waves/level_22.json';
+import wavesLevel23 from './waves/level_23.json';
+import wavesLevel24 from './waves/level_24.json';
+import wavesLevel25 from './waves/level_25.json';
+import wavesLevel26 from './waves/level_26.json';
+import wavesLevel27 from './waves/level_27.json';
+import wavesLevel28 from './waves/level_28.json';
+import wavesLevel29 from './waves/level_29.json';
+import wavesLevel30 from './waves/level_30.json';
+import wavesLevel31 from './waves/level_31.json';
+import wavesLevel32 from './waves/level_32.json';
+import wavesLevel33 from './waves/level_33.json';
+import wavesLevel34 from './waves/level_34.json';
+import wavesLevel35 from './waves/level_35.json';
+import wavesLevel36 from './waves/level_36.json';
+import wavesLevel37 from './waves/level_37.json';
+import wavesLevel38 from './waves/level_38.json';
+import wavesLevel39 from './waves/level_39.json';
+import wavesLevel40 from './waves/level_40.json';
+import wavesLevel41 from './waves/level_41.json';
+import wavesLevel42 from './waves/level_42.json';
+import wavesLevel43 from './waves/level_43.json';
+import wavesLevel44 from './waves/level_44.json';
+import wavesLevel45 from './waves/level_45.json';
+import wavesLevel46 from './waves/level_46.json';
+import wavesLevel47 from './waves/level_47.json';
+import wavesLevel48 from './waves/level_48.json';
+import wavesLevel49 from './waves/level_49.json';
+import wavesLevel50 from './waves/level_50.json';
+import wavesLevel51 from './waves/level_51.json';
+import wavesLevel52 from './waves/level_52.json';
+import wavesLevel53 from './waves/level_53.json';
+import wavesLevel54 from './waves/level_54.json';
+import wavesLevel55 from './waves/level_55.json';
+import wavesLevel56 from './waves/level_56.json';
+import wavesLevel57 from './waves/level_57.json';
+import wavesLevel58 from './waves/level_58.json';
+import wavesLevel59 from './waves/level_59.json';
+import wavesLevel60 from './waves/level_60.json';
+import wavesLevel61 from './waves/level_61.json';
+import wavesLevel62 from './waves/level_62.json';
+import wavesLevel63 from './waves/level_63.json';
+import wavesLevel64 from './waves/level_64.json';
+import wavesLevel65 from './waves/level_65.json';
+import wavesLevel66 from './waves/level_66.json';
+import wavesLevel67 from './waves/level_67.json';
+import wavesLevel68 from './waves/level_68.json';
+import wavesLevel69 from './waves/level_69.json';
+import wavesLevel70 from './waves/level_70.json';
+import wavesLevel71 from './waves/level_71.json';
+import wavesLevel72 from './waves/level_72.json';
+import wavesLevel73 from './waves/level_73.json';
+import wavesLevel74 from './waves/level_74.json';
+import wavesLevel75 from './waves/level_75.json';
+import wavesLevel76 from './waves/level_76.json';
+import wavesLevel77 from './waves/level_77.json';
+import wavesLevel78 from './waves/level_78.json';
+import wavesLevel79 from './waves/level_79.json';
+import wavesLevel80 from './waves/level_80.json';
+import wavesLevel81 from './waves/level_81.json';
+import wavesLevel82 from './waves/level_82.json';
+import wavesLevel83 from './waves/level_83.json';
+import wavesLevel84 from './waves/level_84.json';
+import wavesLevel85 from './waves/level_85.json';
+import wavesLevel86 from './waves/level_86.json';
+import wavesLevel87 from './waves/level_87.json';
+import wavesLevel88 from './waves/level_88.json';
+import wavesLevel89 from './waves/level_89.json';
+import wavesLevel90 from './waves/level_90.json';
+import wavesLevel91 from './waves/level_91.json';
+import wavesLevel92 from './waves/level_92.json';
+import wavesLevel93 from './waves/level_93.json';
+import wavesLevel94 from './waves/level_94.json';
+import wavesLevel95 from './waves/level_95.json';
+import wavesLevel96 from './waves/level_96.json';
+import wavesLevel97 from './waves/level_97.json';
+import wavesLevel98 from './waves/level_98.json';
+import wavesLevel99 from './waves/level_99.json';
+import wavesLevel100 from './waves/level_100.json';
+import wavesLevel101 from './waves/level_101.json';
+import wavesLevel102 from './waves/level_102.json';
+import wavesLevel103 from './waves/level_103.json';
+import wavesLevel104 from './waves/level_104.json';
+import wavesLevel105 from './waves/level_105.json';
+import wavesLevel106 from './waves/level_106.json';
+import wavesLevel107 from './waves/level_107.json';
+import wavesLevel108 from './waves/level_108.json';
+import wavesLevel109 from './waves/level_109.json';
+import wavesLevel110 from './waves/level_110.json';
+import wavesLevel111 from './waves/level_111.json';
+import wavesLevel112 from './waves/level_112.json';
+import wavesLevel113 from './waves/level_113.json';
+import wavesLevel114 from './waves/level_114.json';
+import wavesLevel115 from './waves/level_115.json';
+import wavesLevel116 from './waves/level_116.json';
+import wavesLevel117 from './waves/level_117.json';
+import wavesLevel118 from './waves/level_118.json';
+import wavesLevel119 from './waves/level_119.json';
+import wavesLevel120 from './waves/level_120.json';
+import wavesLevel121 from './waves/level_121.json';
+import wavesLevel122 from './waves/level_122.json';
+import wavesLevel123 from './waves/level_123.json';
+import wavesLevel124 from './waves/level_124.json';
+import wavesLevel125 from './waves/level_125.json';
+import wavesLevel126 from './waves/level_126.json';
+import wavesLevel127 from './waves/level_127.json';
+import wavesLevel128 from './waves/level_128.json';
+import wavesLevel129 from './waves/level_129.json';
+import wavesLevel130 from './waves/level_130.json';
+import wavesLevel131 from './waves/level_131.json';
+import wavesLevel132 from './waves/level_132.json';
+import wavesLevel133 from './waves/level_133.json';
+import wavesLevel134 from './waves/level_134.json';
+import wavesLevel135 from './waves/level_135.json';
+import wavesLevel136 from './waves/level_136.json';
+import wavesLevel137 from './waves/level_137.json';
+import wavesLevel138 from './waves/level_138.json';
+import wavesLevel139 from './waves/level_139.json';
+import wavesLevel140 from './waves/level_140.json';
+import wavesLevel141 from './waves/level_141.json';
+import wavesLevel142 from './waves/level_142.json';
+import wavesLevel143 from './waves/level_143.json';
+import wavesLevel144 from './waves/level_144.json';
+import wavesLevel145 from './waves/level_145.json';
+import wavesLevel146 from './waves/level_146.json';
+import wavesLevel147 from './waves/level_147.json';
+import wavesLevel148 from './waves/level_148.json';
+import wavesLevel149 from './waves/level_149.json';
+import wavesLevel150 from './waves/level_150.json';
+import wavesLevel151 from './waves/level_151.json';
+import wavesLevel152 from './waves/level_152.json';
+import wavesLevel153 from './waves/level_153.json';
+import wavesLevel154 from './waves/level_154.json';
+import wavesLevel155 from './waves/level_155.json';
+import wavesLevel156 from './waves/level_156.json';
+import wavesLevel157 from './waves/level_157.json';
+import wavesLevel158 from './waves/level_158.json';
+import wavesLevel159 from './waves/level_159.json';
+import wavesLevel160 from './waves/level_160.json';
+import wavesLevel161 from './waves/level_161.json';
+import wavesLevel162 from './waves/level_162.json';
+import wavesLevel163 from './waves/level_163.json';
+import wavesLevel164 from './waves/level_164.json';
+import wavesLevel165 from './waves/level_165.json';
+import wavesLevel166 from './waves/level_166.json';
+import wavesLevel167 from './waves/level_167.json';
+import wavesLevel168 from './waves/level_168.json';
+import wavesLevel169 from './waves/level_169.json';
+import wavesLevel170 from './waves/level_170.json';
+import wavesLevel171 from './waves/level_171.json';
+import wavesLevel172 from './waves/level_172.json';
+import wavesLevel173 from './waves/level_173.json';
+import wavesLevel174 from './waves/level_174.json';
+import wavesLevel175 from './waves/level_175.json';
+import wavesLevel176 from './waves/level_176.json';
+import wavesLevel177 from './waves/level_177.json';
+import wavesLevel178 from './waves/level_178.json';
+import wavesLevel179 from './waves/level_179.json';
+import wavesLevel180 from './waves/level_180.json';
+import wavesLevel181 from './waves/level_181.json';
+import wavesLevel182 from './waves/level_182.json';
+import wavesLevel183 from './waves/level_183.json';
+import wavesLevel184 from './waves/level_184.json';
+import wavesLevel185 from './waves/level_185.json';
+import wavesLevel186 from './waves/level_186.json';
+import wavesLevel187 from './waves/level_187.json';
+import wavesLevel188 from './waves/level_188.json';
+import wavesLevel189 from './waves/level_189.json';
+import wavesLevel190 from './waves/level_190.json';
+import wavesLevel191 from './waves/level_191.json';
+import wavesLevel192 from './waves/level_192.json';
+import wavesLevel193 from './waves/level_193.json';
+import wavesLevel194 from './waves/level_194.json';
+import wavesLevel195 from './waves/level_195.json';
+import wavesLevel196 from './waves/level_196.json';
+import wavesLevel197 from './waves/level_197.json';
+import wavesLevel198 from './waves/level_198.json';
+import wavesLevel199 from './waves/level_199.json';
+import wavesLevel200 from './waves/level_200.json';
+import wavesLevel201 from './waves/level_201.json';
+import wavesLevel202 from './waves/level_202.json';
+import wavesLevel203 from './waves/level_203.json';
+import wavesLevel204 from './waves/level_204.json';
+import wavesLevel205 from './waves/level_205.json';
+import wavesLevel206 from './waves/level_206.json';
+import wavesLevel207 from './waves/level_207.json';
+import wavesLevel208 from './waves/level_208.json';
+import wavesLevel209 from './waves/level_209.json';
+import wavesLevel210 from './waves/level_210.json';
+import wavesLevel211 from './waves/level_211.json';
+import wavesLevel212 from './waves/level_212.json';
+import wavesLevel213 from './waves/level_213.json';
+import wavesLevel214 from './waves/level_214.json';
+import wavesLevel215 from './waves/level_215.json';
+import wavesLevel216 from './waves/level_216.json';
+import wavesLevel217 from './waves/level_217.json';
+import wavesLevel218 from './waves/level_218.json';
+import wavesLevel219 from './waves/level_219.json';
+import wavesLevel220 from './waves/level_220.json';
+import wavesLevel221 from './waves/level_221.json';
+import wavesLevel222 from './waves/level_222.json';
+import wavesLevel223 from './waves/level_223.json';
+import wavesLevel224 from './waves/level_224.json';
+import wavesLevel225 from './waves/level_225.json';
+import wavesLevel226 from './waves/level_226.json';
+import wavesLevel227 from './waves/level_227.json';
+import wavesLevel228 from './waves/level_228.json';
+import wavesLevel229 from './waves/level_229.json';
+import wavesLevel230 from './waves/level_230.json';
+import wavesLevel231 from './waves/level_231.json';
+import wavesLevel232 from './waves/level_232.json';
+import wavesLevel233 from './waves/level_233.json';
+import wavesLevel234 from './waves/level_234.json';
+import wavesLevel235 from './waves/level_235.json';
+import wavesLevel236 from './waves/level_236.json';
+import wavesLevel237 from './waves/level_237.json';
+import wavesLevel238 from './waves/level_238.json';
+import wavesLevel239 from './waves/level_239.json';
+import wavesLevel240 from './waves/level_240.json';
+import wavesLevel241 from './waves/level_241.json';
+import wavesLevel242 from './waves/level_242.json';
+import wavesLevel243 from './waves/level_243.json';
+import wavesLevel244 from './waves/level_244.json';
+import wavesLevel245 from './waves/level_245.json';
+import wavesLevel246 from './waves/level_246.json';
+import wavesLevel247 from './waves/level_247.json';
+import wavesLevel248 from './waves/level_248.json';
+import wavesLevel249 from './waves/level_249.json';
+import wavesLevel250 from './waves/level_250.json';
+import wavesLevel251 from './waves/level_251.json';
+import wavesLevel252 from './waves/level_252.json';
+import wavesLevel253 from './waves/level_253.json';
+import wavesLevel254 from './waves/level_254.json';
+import wavesLevel255 from './waves/level_255.json';
+import wavesLevel256 from './waves/level_256.json';
+import wavesLevel257 from './waves/level_257.json';
+import wavesLevel258 from './waves/level_258.json';
+import wavesLevel259 from './waves/level_259.json';
+import wavesLevel260 from './waves/level_260.json';
+import wavesLevel261 from './waves/level_261.json';
+import wavesLevel262 from './waves/level_262.json';
+import wavesLevel263 from './waves/level_263.json';
+import wavesLevel264 from './waves/level_264.json';
+import wavesLevel265 from './waves/level_265.json';
+import wavesLevel266 from './waves/level_266.json';
+import wavesLevel267 from './waves/level_267.json';
+import wavesLevel268 from './waves/level_268.json';
+import wavesLevel269 from './waves/level_269.json';
+import wavesLevel270 from './waves/level_270.json';
+import wavesLevel271 from './waves/level_271.json';
+import wavesLevel272 from './waves/level_272.json';
+import wavesLevel273 from './waves/level_273.json';
+import wavesLevel274 from './waves/level_274.json';
+import wavesLevel275 from './waves/level_275.json';
+import wavesLevel276 from './waves/level_276.json';
+import wavesLevel277 from './waves/level_277.json';
+import wavesLevel278 from './waves/level_278.json';
+import wavesLevel279 from './waves/level_279.json';
+import wavesLevel280 from './waves/level_280.json';
+import wavesLevel281 from './waves/level_281.json';
+import wavesLevel282 from './waves/level_282.json';
+import wavesLevel283 from './waves/level_283.json';
+import wavesLevel284 from './waves/level_284.json';
+import wavesLevel285 from './waves/level_285.json';
+import wavesLevel286 from './waves/level_286.json';
+import wavesLevel287 from './waves/level_287.json';
+import wavesLevel288 from './waves/level_288.json';
+import wavesLevel289 from './waves/level_289.json';
+import wavesLevel290 from './waves/level_290.json';
+import wavesLevel291 from './waves/level_291.json';
+import wavesLevel292 from './waves/level_292.json';
+import wavesLevel293 from './waves/level_293.json';
+import wavesLevel294 from './waves/level_294.json';
+import wavesLevel295 from './waves/level_295.json';
+import wavesLevel296 from './waves/level_296.json';
+import wavesLevel297 from './waves/level_297.json';
+import wavesLevel298 from './waves/level_298.json';
+import wavesLevel299 from './waves/level_299.json';
+import wavesLevel300 from './waves/level_300.json';
+
+function toRecord<T extends { id: string }>(items: T[]): Record<string, T> {
+  return Object.fromEntries(items.map((item) => [item.id, item]));
+}
+
+export function loadGameData(): GameData {
+  return {
+    heroes: toRecord(heroesJson as HeroDef[]),
+    enemies: toRecord(enemiesJson as EnemyDef[]),
+    levels: toRecord(levelsJson as LevelDef[]),
+    weapons: toRecord(weaponsJson as WeaponDef[]),
+    waves: {
+      level_1: wavesLevel1 as WaveConfig[],
+      level_2: wavesLevel2 as WaveConfig[],
+      level_3: wavesLevel3 as WaveConfig[],
+      level_4: wavesLevel4 as WaveConfig[],
+      level_5: wavesLevel5 as WaveConfig[],
+      level_6: wavesLevel6 as WaveConfig[],
+      level_7: wavesLevel7 as WaveConfig[],
+      level_8: wavesLevel8 as WaveConfig[],
+      level_9: wavesLevel9 as WaveConfig[],
+      level_10: wavesLevel10 as WaveConfig[],
+      level_11: wavesLevel11 as WaveConfig[],
+      level_12: wavesLevel12 as WaveConfig[],
+      level_13: wavesLevel13 as WaveConfig[],
+      level_14: wavesLevel14 as WaveConfig[],
+      level_15: wavesLevel15 as WaveConfig[],
+      level_16: wavesLevel16 as WaveConfig[],
+      level_17: wavesLevel17 as WaveConfig[],
+      level_18: wavesLevel18 as WaveConfig[],
+      level_19: wavesLevel19 as WaveConfig[],
+      level_20: wavesLevel20 as WaveConfig[],
+      level_21: wavesLevel21 as WaveConfig[],
+      level_22: wavesLevel22 as WaveConfig[],
+      level_23: wavesLevel23 as WaveConfig[],
+      level_24: wavesLevel24 as WaveConfig[],
+      level_25: wavesLevel25 as WaveConfig[],
+      level_26: wavesLevel26 as WaveConfig[],
+      level_27: wavesLevel27 as WaveConfig[],
+      level_28: wavesLevel28 as WaveConfig[],
+      level_29: wavesLevel29 as WaveConfig[],
+      level_30: wavesLevel30 as WaveConfig[],
+      level_31: wavesLevel31 as WaveConfig[],
+      level_32: wavesLevel32 as WaveConfig[],
+      level_33: wavesLevel33 as WaveConfig[],
+      level_34: wavesLevel34 as WaveConfig[],
+      level_35: wavesLevel35 as WaveConfig[],
+      level_36: wavesLevel36 as WaveConfig[],
+      level_37: wavesLevel37 as WaveConfig[],
+      level_38: wavesLevel38 as WaveConfig[],
+      level_39: wavesLevel39 as WaveConfig[],
+      level_40: wavesLevel40 as WaveConfig[],
+      level_41: wavesLevel41 as WaveConfig[],
+      level_42: wavesLevel42 as WaveConfig[],
+      level_43: wavesLevel43 as WaveConfig[],
+      level_44: wavesLevel44 as WaveConfig[],
+      level_45: wavesLevel45 as WaveConfig[],
+      level_46: wavesLevel46 as WaveConfig[],
+      level_47: wavesLevel47 as WaveConfig[],
+      level_48: wavesLevel48 as WaveConfig[],
+      level_49: wavesLevel49 as WaveConfig[],
+      level_50: wavesLevel50 as WaveConfig[],
+      level_51: wavesLevel51 as WaveConfig[],
+      level_52: wavesLevel52 as WaveConfig[],
+      level_53: wavesLevel53 as WaveConfig[],
+      level_54: wavesLevel54 as WaveConfig[],
+      level_55: wavesLevel55 as WaveConfig[],
+      level_56: wavesLevel56 as WaveConfig[],
+      level_57: wavesLevel57 as WaveConfig[],
+      level_58: wavesLevel58 as WaveConfig[],
+      level_59: wavesLevel59 as WaveConfig[],
+      level_60: wavesLevel60 as WaveConfig[],
+      level_61: wavesLevel61 as WaveConfig[],
+      level_62: wavesLevel62 as WaveConfig[],
+      level_63: wavesLevel63 as WaveConfig[],
+      level_64: wavesLevel64 as WaveConfig[],
+      level_65: wavesLevel65 as WaveConfig[],
+      level_66: wavesLevel66 as WaveConfig[],
+      level_67: wavesLevel67 as WaveConfig[],
+      level_68: wavesLevel68 as WaveConfig[],
+      level_69: wavesLevel69 as WaveConfig[],
+      level_70: wavesLevel70 as WaveConfig[],
+      level_71: wavesLevel71 as WaveConfig[],
+      level_72: wavesLevel72 as WaveConfig[],
+      level_73: wavesLevel73 as WaveConfig[],
+      level_74: wavesLevel74 as WaveConfig[],
+      level_75: wavesLevel75 as WaveConfig[],
+      level_76: wavesLevel76 as WaveConfig[],
+      level_77: wavesLevel77 as WaveConfig[],
+      level_78: wavesLevel78 as WaveConfig[],
+      level_79: wavesLevel79 as WaveConfig[],
+      level_80: wavesLevel80 as WaveConfig[],
+      level_81: wavesLevel81 as WaveConfig[],
+      level_82: wavesLevel82 as WaveConfig[],
+      level_83: wavesLevel83 as WaveConfig[],
+      level_84: wavesLevel84 as WaveConfig[],
+      level_85: wavesLevel85 as WaveConfig[],
+      level_86: wavesLevel86 as WaveConfig[],
+      level_87: wavesLevel87 as WaveConfig[],
+      level_88: wavesLevel88 as WaveConfig[],
+      level_89: wavesLevel89 as WaveConfig[],
+      level_90: wavesLevel90 as WaveConfig[],
+      level_91: wavesLevel91 as WaveConfig[],
+      level_92: wavesLevel92 as WaveConfig[],
+      level_93: wavesLevel93 as WaveConfig[],
+      level_94: wavesLevel94 as WaveConfig[],
+      level_95: wavesLevel95 as WaveConfig[],
+      level_96: wavesLevel96 as WaveConfig[],
+      level_97: wavesLevel97 as WaveConfig[],
+      level_98: wavesLevel98 as WaveConfig[],
+      level_99: wavesLevel99 as WaveConfig[],
+      level_100: wavesLevel100 as WaveConfig[],
+      level_101: wavesLevel101 as WaveConfig[],
+      level_102: wavesLevel102 as WaveConfig[],
+      level_103: wavesLevel103 as WaveConfig[],
+      level_104: wavesLevel104 as WaveConfig[],
+      level_105: wavesLevel105 as WaveConfig[],
+      level_106: wavesLevel106 as WaveConfig[],
+      level_107: wavesLevel107 as WaveConfig[],
+      level_108: wavesLevel108 as WaveConfig[],
+      level_109: wavesLevel109 as WaveConfig[],
+      level_110: wavesLevel110 as WaveConfig[],
+      level_111: wavesLevel111 as WaveConfig[],
+      level_112: wavesLevel112 as WaveConfig[],
+      level_113: wavesLevel113 as WaveConfig[],
+      level_114: wavesLevel114 as WaveConfig[],
+      level_115: wavesLevel115 as WaveConfig[],
+      level_116: wavesLevel116 as WaveConfig[],
+      level_117: wavesLevel117 as WaveConfig[],
+      level_118: wavesLevel118 as WaveConfig[],
+      level_119: wavesLevel119 as WaveConfig[],
+      level_120: wavesLevel120 as WaveConfig[],
+      level_121: wavesLevel121 as WaveConfig[],
+      level_122: wavesLevel122 as WaveConfig[],
+      level_123: wavesLevel123 as WaveConfig[],
+      level_124: wavesLevel124 as WaveConfig[],
+      level_125: wavesLevel125 as WaveConfig[],
+      level_126: wavesLevel126 as WaveConfig[],
+      level_127: wavesLevel127 as WaveConfig[],
+      level_128: wavesLevel128 as WaveConfig[],
+      level_129: wavesLevel129 as WaveConfig[],
+      level_130: wavesLevel130 as WaveConfig[],
+      level_131: wavesLevel131 as WaveConfig[],
+      level_132: wavesLevel132 as WaveConfig[],
+      level_133: wavesLevel133 as WaveConfig[],
+      level_134: wavesLevel134 as WaveConfig[],
+      level_135: wavesLevel135 as WaveConfig[],
+      level_136: wavesLevel136 as WaveConfig[],
+      level_137: wavesLevel137 as WaveConfig[],
+      level_138: wavesLevel138 as WaveConfig[],
+      level_139: wavesLevel139 as WaveConfig[],
+      level_140: wavesLevel140 as WaveConfig[],
+      level_141: wavesLevel141 as WaveConfig[],
+      level_142: wavesLevel142 as WaveConfig[],
+      level_143: wavesLevel143 as WaveConfig[],
+      level_144: wavesLevel144 as WaveConfig[],
+      level_145: wavesLevel145 as WaveConfig[],
+      level_146: wavesLevel146 as WaveConfig[],
+      level_147: wavesLevel147 as WaveConfig[],
+      level_148: wavesLevel148 as WaveConfig[],
+      level_149: wavesLevel149 as WaveConfig[],
+      level_150: wavesLevel150 as WaveConfig[],
+      level_151: wavesLevel151 as WaveConfig[],
+      level_152: wavesLevel152 as WaveConfig[],
+      level_153: wavesLevel153 as WaveConfig[],
+      level_154: wavesLevel154 as WaveConfig[],
+      level_155: wavesLevel155 as WaveConfig[],
+      level_156: wavesLevel156 as WaveConfig[],
+      level_157: wavesLevel157 as WaveConfig[],
+      level_158: wavesLevel158 as WaveConfig[],
+      level_159: wavesLevel159 as WaveConfig[],
+      level_160: wavesLevel160 as WaveConfig[],
+      level_161: wavesLevel161 as WaveConfig[],
+      level_162: wavesLevel162 as WaveConfig[],
+      level_163: wavesLevel163 as WaveConfig[],
+      level_164: wavesLevel164 as WaveConfig[],
+      level_165: wavesLevel165 as WaveConfig[],
+      level_166: wavesLevel166 as WaveConfig[],
+      level_167: wavesLevel167 as WaveConfig[],
+      level_168: wavesLevel168 as WaveConfig[],
+      level_169: wavesLevel169 as WaveConfig[],
+      level_170: wavesLevel170 as WaveConfig[],
+      level_171: wavesLevel171 as WaveConfig[],
+      level_172: wavesLevel172 as WaveConfig[],
+      level_173: wavesLevel173 as WaveConfig[],
+      level_174: wavesLevel174 as WaveConfig[],
+      level_175: wavesLevel175 as WaveConfig[],
+      level_176: wavesLevel176 as WaveConfig[],
+      level_177: wavesLevel177 as WaveConfig[],
+      level_178: wavesLevel178 as WaveConfig[],
+      level_179: wavesLevel179 as WaveConfig[],
+      level_180: wavesLevel180 as WaveConfig[],
+      level_181: wavesLevel181 as WaveConfig[],
+      level_182: wavesLevel182 as WaveConfig[],
+      level_183: wavesLevel183 as WaveConfig[],
+      level_184: wavesLevel184 as WaveConfig[],
+      level_185: wavesLevel185 as WaveConfig[],
+      level_186: wavesLevel186 as WaveConfig[],
+      level_187: wavesLevel187 as WaveConfig[],
+      level_188: wavesLevel188 as WaveConfig[],
+      level_189: wavesLevel189 as WaveConfig[],
+      level_190: wavesLevel190 as WaveConfig[],
+      level_191: wavesLevel191 as WaveConfig[],
+      level_192: wavesLevel192 as WaveConfig[],
+      level_193: wavesLevel193 as WaveConfig[],
+      level_194: wavesLevel194 as WaveConfig[],
+      level_195: wavesLevel195 as WaveConfig[],
+      level_196: wavesLevel196 as WaveConfig[],
+      level_197: wavesLevel197 as WaveConfig[],
+      level_198: wavesLevel198 as WaveConfig[],
+      level_199: wavesLevel199 as WaveConfig[],
+      level_200: wavesLevel200 as WaveConfig[],
+      level_201: wavesLevel201 as WaveConfig[],
+      level_202: wavesLevel202 as WaveConfig[],
+      level_203: wavesLevel203 as WaveConfig[],
+      level_204: wavesLevel204 as WaveConfig[],
+      level_205: wavesLevel205 as WaveConfig[],
+      level_206: wavesLevel206 as WaveConfig[],
+      level_207: wavesLevel207 as WaveConfig[],
+      level_208: wavesLevel208 as WaveConfig[],
+      level_209: wavesLevel209 as WaveConfig[],
+      level_210: wavesLevel210 as WaveConfig[],
+      level_211: wavesLevel211 as WaveConfig[],
+      level_212: wavesLevel212 as WaveConfig[],
+      level_213: wavesLevel213 as WaveConfig[],
+      level_214: wavesLevel214 as WaveConfig[],
+      level_215: wavesLevel215 as WaveConfig[],
+      level_216: wavesLevel216 as WaveConfig[],
+      level_217: wavesLevel217 as WaveConfig[],
+      level_218: wavesLevel218 as WaveConfig[],
+      level_219: wavesLevel219 as WaveConfig[],
+      level_220: wavesLevel220 as WaveConfig[],
+      level_221: wavesLevel221 as WaveConfig[],
+      level_222: wavesLevel222 as WaveConfig[],
+      level_223: wavesLevel223 as WaveConfig[],
+      level_224: wavesLevel224 as WaveConfig[],
+      level_225: wavesLevel225 as WaveConfig[],
+      level_226: wavesLevel226 as WaveConfig[],
+      level_227: wavesLevel227 as WaveConfig[],
+      level_228: wavesLevel228 as WaveConfig[],
+      level_229: wavesLevel229 as WaveConfig[],
+      level_230: wavesLevel230 as WaveConfig[],
+      level_231: wavesLevel231 as WaveConfig[],
+      level_232: wavesLevel232 as WaveConfig[],
+      level_233: wavesLevel233 as WaveConfig[],
+      level_234: wavesLevel234 as WaveConfig[],
+      level_235: wavesLevel235 as WaveConfig[],
+      level_236: wavesLevel236 as WaveConfig[],
+      level_237: wavesLevel237 as WaveConfig[],
+      level_238: wavesLevel238 as WaveConfig[],
+      level_239: wavesLevel239 as WaveConfig[],
+      level_240: wavesLevel240 as WaveConfig[],
+      level_241: wavesLevel241 as WaveConfig[],
+      level_242: wavesLevel242 as WaveConfig[],
+      level_243: wavesLevel243 as WaveConfig[],
+      level_244: wavesLevel244 as WaveConfig[],
+      level_245: wavesLevel245 as WaveConfig[],
+      level_246: wavesLevel246 as WaveConfig[],
+      level_247: wavesLevel247 as WaveConfig[],
+      level_248: wavesLevel248 as WaveConfig[],
+      level_249: wavesLevel249 as WaveConfig[],
+      level_250: wavesLevel250 as WaveConfig[],
+      level_251: wavesLevel251 as WaveConfig[],
+      level_252: wavesLevel252 as WaveConfig[],
+      level_253: wavesLevel253 as WaveConfig[],
+      level_254: wavesLevel254 as WaveConfig[],
+      level_255: wavesLevel255 as WaveConfig[],
+      level_256: wavesLevel256 as WaveConfig[],
+      level_257: wavesLevel257 as WaveConfig[],
+      level_258: wavesLevel258 as WaveConfig[],
+      level_259: wavesLevel259 as WaveConfig[],
+      level_260: wavesLevel260 as WaveConfig[],
+      level_261: wavesLevel261 as WaveConfig[],
+      level_262: wavesLevel262 as WaveConfig[],
+      level_263: wavesLevel263 as WaveConfig[],
+      level_264: wavesLevel264 as WaveConfig[],
+      level_265: wavesLevel265 as WaveConfig[],
+      level_266: wavesLevel266 as WaveConfig[],
+      level_267: wavesLevel267 as WaveConfig[],
+      level_268: wavesLevel268 as WaveConfig[],
+      level_269: wavesLevel269 as WaveConfig[],
+      level_270: wavesLevel270 as WaveConfig[],
+      level_271: wavesLevel271 as WaveConfig[],
+      level_272: wavesLevel272 as WaveConfig[],
+      level_273: wavesLevel273 as WaveConfig[],
+      level_274: wavesLevel274 as WaveConfig[],
+      level_275: wavesLevel275 as WaveConfig[],
+      level_276: wavesLevel276 as WaveConfig[],
+      level_277: wavesLevel277 as WaveConfig[],
+      level_278: wavesLevel278 as WaveConfig[],
+      level_279: wavesLevel279 as WaveConfig[],
+      level_280: wavesLevel280 as WaveConfig[],
+      level_281: wavesLevel281 as WaveConfig[],
+      level_282: wavesLevel282 as WaveConfig[],
+      level_283: wavesLevel283 as WaveConfig[],
+      level_284: wavesLevel284 as WaveConfig[],
+      level_285: wavesLevel285 as WaveConfig[],
+      level_286: wavesLevel286 as WaveConfig[],
+      level_287: wavesLevel287 as WaveConfig[],
+      level_288: wavesLevel288 as WaveConfig[],
+      level_289: wavesLevel289 as WaveConfig[],
+      level_290: wavesLevel290 as WaveConfig[],
+      level_291: wavesLevel291 as WaveConfig[],
+      level_292: wavesLevel292 as WaveConfig[],
+      level_293: wavesLevel293 as WaveConfig[],
+      level_294: wavesLevel294 as WaveConfig[],
+      level_295: wavesLevel295 as WaveConfig[],
+      level_296: wavesLevel296 as WaveConfig[],
+      level_297: wavesLevel297 as WaveConfig[],
+      level_298: wavesLevel298 as WaveConfig[],
+      level_299: wavesLevel299 as WaveConfig[],
+      level_300: wavesLevel300 as WaveConfig[],
+    },
+  };
+}
+
+export const gameData = loadGameData();
+
+export function getLevelsInOrder(): LevelDef[] {
+  return Object.values(gameData.levels).sort((a, b) => a.order - b.order);
+}
+
+export function getHero(defId: string): HeroDef | undefined {
+  return gameData.heroes[defId];
+}
+
+export function getLevel(levelId: string): LevelDef | undefined {
+  return gameData.levels[levelId];
+}
+
+export function getUnlockHeroName(level: LevelDef): string | null {
+  if (!level.unlockHeroId) return null;
+  return gameData.heroes[level.unlockHeroId]?.name ?? null;
+}

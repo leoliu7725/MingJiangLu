@@ -1,0 +1,128 @@
+[
+  {
+    "id": "w1",
+    "triggerAtMs": 4600,
+    "spawns": [
+      {
+        "enemyId": "stealth_scout",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w2",
+    "triggerAtMs": 16560,
+    "spawns": [
+      {
+        "enemyId": "grappler",
+        "row": 1,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "raider",
+        "row": 3,
+        "count": 6,
+        "intervalMs": 840
+      }
+    ]
+  },
+  {
+    "id": "w3",
+    "triggerAtMs": 34960,
+    "spawns": [
+      {
+        "enemyId": "assassin",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "stealth_scout",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w4",
+    "triggerAtMs": 53360,
+    "spawns": [
+      {
+        "enemyId": "elite_guard",
+        "row": 2,
+        "count": 6,
+        "intervalMs": 1260
+      }
+    ]
+  },
+  {
+    "id": "w5",
+    "triggerAtMs": 75440,
+    "spawns": [
+      {
+        "enemyId": "grappler",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "grappler",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w6",
+    "triggerAtMs": 101200,
+    "spawns": [
+      {
+        "enemyId": "assassin",
+        "row": 1,
+        "count": 6,
+        "intervalMs": 1050
+      },
+      {
+        "enemyId": "stealth_scout",
+        "row": 3,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w7",
+    "triggerAtMs": 128800,
+    "spawns": [
+      {
+        "enemyId": "berserker",
+        "row": 2,
+        "count": 6,
+        "intervalMs": 1470
+      }
+    ]
+  },
+  {
+    "id": "w8",
+    "triggerAtMs": 151800,
+    "spawns": [
+      {
+        "enemyId": "grappler",
+        "row": 2,
+        "count": 6,
+        "intervalMs": 840
+      },
+      {
+        "enemyId": "stealth_scout",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  }
+]

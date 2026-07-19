@@ -1,0 +1,9 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "raider", "row": 1, "count": 2, "intervalMs": 2000 }] },
+  { "id": "w2", "triggerAtMs": 18000, "spawns": [{ "enemyId": "raider", "row": 3, "count": 2, "intervalMs": 2000 }] },
+  { "id": "w3", "triggerAtMs": 35000, "spawns": [{ "enemyId": "elite_guard", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "raider", "row": 0, "count": 1, "intervalMs": 0 }] },
+  { "id": "w4", "triggerAtMs": 55000, "spawns": [{ "enemyId": "swarm", "row": 2, "count": 5, "intervalMs": 1000 }] },
+  { "id": "w5", "triggerAtMs": 75000, "spawns": [{ "enemyId": "armored", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 3, "count": 1, "intervalMs": 3500 }] },
+  { "id": "w6", "triggerAtMs": 100000, "spawns": [{ "enemyId": "raider", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "raider", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "raider", "row": 4, "count": 1, "intervalMs": 1500 }] },
+  { "id": "w7", "triggerAtMs": 125000, "spawns": [{ "enemyId": "elite_guard", "row": 2, "count": 2, "intervalMs": 2500 }] }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "mirror_copier", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "splitter", "row": 0, "count": 2, "intervalMs": 1000 }]},
+  { "id": "w2", "triggerAtMs": 25000, "spawns": [{ "enemyId": "curse_monolith", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "symbiote", "row": 1, "count": 1, "intervalMs": 0 }]},
+  { "id": "w3", "triggerAtMs": 50000, "spawns": [{ "enemyId": "silence_monolith", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "golden_arhat", "row": 1, "count": 2, "intervalMs": 2000 }, { "enemyId": "golden_arhat", "row": 3, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w4", "triggerAtMs": 80000, "spawns": [{ "enemyId": "mirror_copier", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "mirror_copier", "row": 3, "count": 1, "intervalMs": 0 }, { "enemyId": "splitter", "row": 2, "count": 2, "intervalMs": 800 }]},
+  { "id": "w5", "triggerAtMs": 115000, "spawns": [{ "enemyId": "curse_monolith", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "curse_monolith", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 500 }]},
+  { "id": "w6", "triggerAtMs": 150000, "spawns": [{ "enemyId": "silence_monolith", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "symbiote", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "splitter", "row": 3, "count": 2, "intervalMs": 600 }]},
+  { "id": "w7", "triggerAtMs": 190000, "spawns": [{ "enemyId": "golden_arhat", "row": 0, "count": 3, "intervalMs": 1500 }, { "enemyId": "mirror_copier", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "golden_arhat", "row": 4, "count": 3, "intervalMs": 1500 }]},
+  { "id": "w8", "triggerAtMs": 230000, "spawns": [{ "enemyId": "ultimate_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "curse_monolith", "row": 2, "count": 1, "intervalMs": 5000 }]},
+  { "id": "w9", "triggerAtMs": 270000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "splitter", "row": 0, "count": 3, "intervalMs": 500 }, { "enemyId": "mirror_copier", "row": 2, "count": 2, "intervalMs": 0 }]},
+  { "id": "w10", "triggerAtMs": 300000, "spawns": [{ "enemyId": "ultimate_dragon", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "ultimate_dragon", "row": 3, "count": 1, "intervalMs": 0 }, { "enemyId": "silence_monolith", "row": 2, "count": 1, "intervalMs": 0 }]}
+]

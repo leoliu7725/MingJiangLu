@@ -1,0 +1,50 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [
+    { "enemyId": "time_worm", "row": 2, "count": 1, "intervalMs": 0 },
+    { "enemyId": "toxic_witch", "row": 1, "count": 3, "intervalMs": 600 },
+    { "enemyId": "toxic_witch", "row": 3, "count": 3, "intervalMs": 600 }
+  ]},
+  { "id": "w2", "triggerAtMs": 22000, "spawns": [
+    { "enemyId": "banner_bearer", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "raider", "row": 0, "count": 6, "intervalMs": 350 },
+    { "enemyId": "raider", "row": 4, "count": 6, "intervalMs": 350 }
+  ]},
+  { "id": "w3", "triggerAtMs": 52000, "spawns": [
+    { "enemyId": "plague_shaman", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "time_worm", "row": 2, "count": 1, "intervalMs": 0 },
+    { "enemyId": "plague_shaman", "row": 3, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w4", "triggerAtMs": 82000, "spawns": [
+    { "enemyId": "banner_bearer", "row": 0, "count": 2, "intervalMs": 0 },
+    { "enemyId": "elite_guard", "row": 2, "count": 3, "intervalMs": 600 },
+    { "enemyId": "banner_bearer", "row": 4, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w5", "triggerAtMs": 115000, "spawns": [
+    { "enemyId": "time_worm", "row": 1, "count": 1, "intervalMs": 0 },
+    { "enemyId": "time_worm", "row": 3, "count": 1, "intervalMs": 0 },
+    { "enemyId": "berserker", "row": 2, "count": 8, "intervalMs": 350 }
+  ]},
+  { "id": "w6", "triggerAtMs": 148000, "spawns": [
+    { "enemyId": "banner_bearer", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "banner_bearer", "row": 3, "count": 2, "intervalMs": 0 },
+    { "enemyId": "time_worm", "row": 2, "count": 1, "intervalMs": 3000 }
+  ]},
+  { "id": "w7", "triggerAtMs": 182000, "spawns": [
+    { "enemyId": "crimson_duke", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "phantom_lord", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "time_worm", "row": 2, "count": 1, "intervalMs": 0 },
+    { "enemyId": "crimson_duke", "row": 3, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w8", "triggerAtMs": 215000, "spawns": [
+    { "enemyId": "banner_bearer", "row": 0, "count": 3, "intervalMs": 500 },
+    { "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "time_worm", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "banner_bearer", "row": 4, "count": 3, "intervalMs": 500 }
+  ]},
+  { "id": "w9", "triggerAtMs": 250000, "spawns": [
+    { "enemyId": "time_worm", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "iron_behemoth", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "iron_behemoth", "row": 3, "count": 2, "intervalMs": 0 }
+  ]}
+]

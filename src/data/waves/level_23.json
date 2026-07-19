@@ -1,0 +1,15 @@
+[
+  { "id": "w1", "triggerAtMs": 2800, "spawns": [{ "enemyId": "fund_reaver", "row": 2, "count": 5, "intervalMs": 550 }] },
+  { "id": "w2", "triggerAtMs": 16000, "spawns": [{ "enemyId": "seal_eater", "row": 1, "count": 3, "intervalMs": 700 }, { "enemyId": "seal_eater", "row": 3, "count": 3, "intervalMs": 700 }] },
+  { "id": "w3", "triggerAtMs": 40000, "spawns": [{ "enemyId": "void_stalker", "row": 0, "count": 3, "intervalMs": 600 }, { "enemyId": "void_stalker", "row": 4, "count": 3, "intervalMs": 600 }] },
+  { "id": "w4", "triggerAtMs": 68000, "spawns": [{ "enemyId": "hell_storm_cart", "row": 2, "count": 2, "intervalMs": 0 }] },
+  { "id": "w5", "triggerAtMs": 96000, "spawns": [{ "enemyId": "necromancer", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "dread_warden", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "necromancer", "row": 4, "count": 2, "intervalMs": 0 }] },
+  { "id": "w6", "triggerAtMs": 125000, "spawns": [{ "enemyId": "soul_binder", "row": 2, "count": 3, "intervalMs": 1000 }] },
+  { "id": "w7", "triggerAtMs": 155000, "spawns": [{ "enemyId": "mirror_twin", "row": 1, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_wraith", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "phantom_lord", "row": 3, "count": 2, "intervalMs": 0 }] },
+  { "id": "w8", "triggerAtMs": 185000, "spawns": [{ "enemyId": "wrath_giant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "iron_behemoth", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "iron_behemoth", "row": 4, "count": 1, "intervalMs": 0 }] },
+  { "id": "w9", "triggerAtMs": 215000, "spawns": [
+    { "enemyId": "fund_reaver", "row": 1, "count": 4, "intervalMs": 500 },
+    { "enemyId": "void_stalker", "row": 2, "count": 3, "intervalMs": 500 },
+    { "enemyId": "fund_reaver", "row": 3, "count": 4, "intervalMs": 500 }
+  ]}
+]

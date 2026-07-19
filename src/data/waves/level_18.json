@@ -1,0 +1,248 @@
+[
+  {
+    "id": "w1",
+    "triggerAtMs": 2760,
+    "spawns": [
+      {
+        "enemyId": "plague_shaman",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w2",
+    "triggerAtMs": 13800,
+    "spawns": [
+      {
+        "enemyId": "formation_blocker",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "grappler",
+        "row": 1,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w3",
+    "triggerAtMs": 29440,
+    "spawns": [
+      {
+        "enemyId": "stealth_scout",
+        "row": 0,
+        "count": 6,
+        "intervalMs": 756
+      },
+      {
+        "enemyId": "agitator",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w4",
+    "triggerAtMs": 47840,
+    "spawns": [
+      {
+        "enemyId": "linked_cavalry",
+        "row": 1,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "linked_cavalry",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w5",
+    "triggerAtMs": 69000,
+    "spawns": [
+      {
+        "enemyId": "death_detonator",
+        "row": 2,
+        "count": 7,
+        "intervalMs": 840
+      }
+    ]
+  },
+  {
+    "id": "w6",
+    "triggerAtMs": 92000,
+    "spawns": [
+      {
+        "enemyId": "scavenger",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "scavenger",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "siege_ram",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w7",
+    "triggerAtMs": 115000,
+    "spawns": [
+      {
+        "enemyId": "agitator",
+        "row": 1,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "plague_shaman",
+        "row": 3,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w8",
+    "triggerAtMs": 138000,
+    "spawns": [
+      {
+        "enemyId": "formation_blocker",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "formation_blocker",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w9",
+    "triggerAtMs": 161000,
+    "spawns": [
+      {
+        "enemyId": "linked_cavalry",
+        "row": 0,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "linked_cavalry",
+        "row": 4,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "stealth_scout",
+        "row": 2,
+        "count": 6,
+        "intervalMs": 840
+      }
+    ]
+  },
+  {
+    "id": "w10",
+    "triggerAtMs": 184000,
+    "spawns": [
+      {
+        "enemyId": "agitator",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "death_detonator",
+        "row": 1,
+        "count": 6,
+        "intervalMs": 630
+      },
+      {
+        "enemyId": "scavenger",
+        "row": 3,
+        "count": 6,
+        "intervalMs": 630
+      }
+    ]
+  },
+  {
+    "id": "w8b",
+    "triggerAtMs": 151800,
+    "spawns": [
+      {
+        "enemyId": "hell_storm_cart",
+        "row": 0,
+        "count": 2,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "hell_storm_cart",
+        "row": 4,
+        "count": 2,
+        "intervalMs": 1800
+      }
+    ]
+  },
+  {
+    "id": "w10b",
+    "triggerAtMs": 193200,
+    "spawns": [
+      {
+        "enemyId": "soul_binder",
+        "row": 2,
+        "count": 3,
+        "intervalMs": 1500
+      },
+      {
+        "enemyId": "hell_storm_cart",
+        "row": 2,
+        "count": 2,
+        "intervalMs": 0
+      }
+    ]
+  },
+  {
+    "id": "w10c",
+    "triggerAtMs": 195000,
+    "spawns": [
+      {
+        "enemyId": "siege_ram",
+        "row": 0,
+        "count": 2,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "siege_ram",
+        "row": 4,
+        "count": 2,
+        "intervalMs": 0
+      },
+      {
+        "enemyId": "hell_storm_cart",
+        "row": 2,
+        "count": 2,
+        "intervalMs": 0
+      }
+    ]
+  }
+]

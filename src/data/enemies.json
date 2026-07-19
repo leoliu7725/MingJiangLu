@@ -1,0 +1,837 @@
+[
+  {
+    "id": "bandit",
+    "name": "流寇",
+    "maxHp": 439,
+    "defense": 0,
+    "speed": 0.34,
+    "damage": 33,
+    "barrierDamage": 1,
+    "emoji": "👹"
+  },
+  {
+    "id": "raider",
+    "name": "轻骑",
+    "maxHp": 308,
+    "defense": 0,
+    "speed": 0.51,
+    "damage": 25,
+    "barrierDamage": 1,
+    "emoji": "🏇"
+  },
+  {
+    "id": "armored",
+    "name": "铁甲兵",
+    "maxHp": 1226,
+    "defense": 15,
+    "speed": 0.24,
+    "damage": 39,
+    "barrierDamage": 3,
+    "emoji": "🛡️"
+  },
+  {
+    "id": "swarm",
+    "name": "溃兵群",
+    "maxHp": 263,
+    "defense": 0,
+    "speed": 0.39,
+    "damage": 22,
+    "barrierDamage": 1,
+    "emoji": "👥"
+  },
+  {
+    "id": "elite_guard",
+    "name": "精锐护卫",
+    "maxHp": 2500,
+    "defense": 10,
+    "speed": 0.29,
+    "damage": 36,
+    "barrierDamage": 1,
+    "emoji": "⚔️"
+  },
+  {
+    "id": "berserker",
+    "name": "狂战士",
+    "maxHp": 1000,
+    "defense": 0,
+    "speed": 0.58,
+    "damage": 47,
+    "barrierDamage": 3,
+    "emoji": "🔥"
+  },
+  {
+    "id": "shield_wall",
+    "name": "盾墙兵",
+    "maxHp": 2000,
+    "defense": 25,
+    "speed": 0.2,
+    "damage": 33,
+    "barrierDamage": 1,
+    "emoji": "🧱"
+  },
+  {
+    "id": "siege_ram",
+    "name": "攻城槌",
+    "maxHp": 2500,
+    "defense": 12,
+    "speed": 0.17,
+    "damage": 54,
+    "barrierDamage": 7,
+    "emoji": "🪵"
+  },
+  {
+    "id": "assassin",
+    "name": "刺客",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.67,
+    "damage": 36,
+    "barrierDamage": 3,
+    "emoji": "🗡️"
+  },
+  {
+    "id": "plague_shaman",
+    "name": "巫祝·疫瘴师",
+    "maxHp": 1000,
+    "defense": 7,
+    "speed": 0.26,
+    "damage": 25,
+    "barrierDamage": 1,
+    "emoji": "🧪",
+    "mechanic": "plague_shaman"
+  },
+  {
+    "id": "grappler",
+    "name": "飞索客",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.46,
+    "damage": 22,
+    "barrierDamage": 1,
+    "emoji": "🪝",
+    "mechanic": "grappler"
+  },
+  {
+    "id": "linked_cavalry",
+    "name": "连环铁骑",
+    "maxHp": 1000,
+    "defense": 12,
+    "speed": 0.32,
+    "damage": 34,
+    "barrierDamage": 3,
+    "emoji": "⛓️",
+    "mechanic": "linked_cavalry"
+  },
+  {
+    "id": "death_detonator",
+    "name": "背城戟士",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.39,
+    "damage": 26,
+    "barrierDamage": 1,
+    "emoji": "💥",
+    "mechanic": "death_detonator"
+  },
+  {
+    "id": "stealth_scout",
+    "name": "玄甲斥候",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.63,
+    "damage": 33,
+    "barrierDamage": 3,
+    "emoji": "👤",
+    "mechanic": "stealth_scout"
+  },
+  {
+    "id": "formation_blocker",
+    "name": "阻阵巨杠",
+    "maxHp": 2000,
+    "defense": 19,
+    "speed": 0.14,
+    "damage": 28,
+    "barrierDamage": 1,
+    "emoji": "🏗️",
+    "mechanic": "formation_blocker"
+  },
+  {
+    "id": "agitator",
+    "name": "离间说客",
+    "maxHp": 1000,
+    "defense": 6,
+    "speed": 0.36,
+    "damage": 19,
+    "barrierDamage": 1,
+    "emoji": "🎭",
+    "mechanic": "agitator"
+  },
+  {
+    "id": "scavenger",
+    "name": "拾戈卒",
+    "maxHp": 1000,
+    "defense": 4,
+    "speed": 0.31,
+    "damage": 25,
+    "barrierDamage": 1,
+    "emoji": "⚔️",
+    "mechanic": "scavenger"
+  },
+  {
+    "id": "hell_storm_cart",
+    "name": "雷火攻城车",
+    "maxHp": 2000,
+    "defense": 11,
+    "speed": 0.22,
+    "damage": 43,
+    "barrierDamage": 6,
+    "emoji": "⚡",
+    "mechanic": "hell_storm"
+  },
+  {
+    "id": "soul_binder",
+    "name": "摄魂监军",
+    "maxHp": 1000,
+    "defense": 7,
+    "speed": 0.34,
+    "damage": 22,
+    "barrierDamage": 1,
+    "emoji": "👁️",
+    "mechanic": "soul_bind"
+  },
+  {
+    "id": "bronze_titan",
+    "name": "青铜巨像",
+    "maxHp": 2500,
+    "defense": 27,
+    "speed": 0.18,
+    "damage": 43,
+    "barrierDamage": 3,
+    "emoji": "🗿"
+  },
+  {
+    "id": "iron_pagoda",
+    "name": "铁浮屠",
+    "maxHp": 3000,
+    "defense": 33,
+    "speed": 0.13,
+    "damage": 50,
+    "barrierDamage": 4,
+    "emoji": "🏯"
+  },
+  {
+    "id": "war_elephant",
+    "name": "战象",
+    "maxHp": 3000,
+    "defense": 17,
+    "speed": 0.15,
+    "damage": 59,
+    "barrierDamage": 8,
+    "emoji": "🐘"
+  },
+  {
+    "id": "brutish_raider",
+    "name": "蛮族重骑",
+    "maxHp": 1500,
+    "defense": 14,
+    "speed": 0.42,
+    "damage": 40,
+    "barrierDamage": 3,
+    "emoji": "🪓"
+  },
+  {
+    "id": "wolf_runner",
+    "name": "狼奔卒",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.75,
+    "damage": 23,
+    "barrierDamage": 1,
+    "emoji": "🐺"
+  },
+  {
+    "id": "hornet_swarm",
+    "name": "马蜂群",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.81,
+    "damage": 17,
+    "barrierDamage": 1,
+    "emoji": "🐝"
+  },
+  {
+    "id": "dart_thrower",
+    "name": "飞镖客",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.64,
+    "damage": 29,
+    "barrierDamage": 1,
+    "emoji": "🎯"
+  },
+  {
+    "id": "toxic_witch",
+    "name": "瘴气巫妪",
+    "maxHp": 1000,
+    "defense": 8,
+    "speed": 0.25,
+    "damage": 23,
+    "barrierDamage": 1,
+    "emoji": "☠️",
+    "mechanic": "plague_shaman"
+  },
+  {
+    "id": "void_stalker",
+    "name": "虚空掠影",
+    "maxHp": 2000,
+    "defense": 22,
+    "speed": 0.37,
+    "damage": 34,
+    "barrierDamage": 3,
+    "emoji": "🌌",
+    "mechanic": "phase_stalker",
+    "immuneToKnockback": true
+  },
+  {
+    "id": "mirror_twin",
+    "name": "镜影双生",
+    "maxHp": 1500,
+    "defense": 11,
+    "speed": 0.31,
+    "damage": 34,
+    "barrierDamage": 3,
+    "emoji": "🪞",
+    "mechanic": "twin_split"
+  },
+  {
+    "id": "twin_shard",
+    "name": "镜影碎灵",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.5,
+    "damage": 22,
+    "barrierDamage": 1,
+    "emoji": "✨"
+  },
+  {
+    "id": "crimson_duke",
+    "name": "嗜血公爵",
+    "maxHp": 1500,
+    "defense": 14,
+    "speed": 0.29,
+    "damage": 40,
+    "barrierDamage": 3,
+    "emoji": "🩸",
+    "mechanic": "blood_duke"
+  },
+  {
+    "id": "halo_captain",
+    "name": "圣环队长",
+    "maxHp": 1500,
+    "defense": 18,
+    "speed": 0.24,
+    "damage": 28,
+    "barrierDamage": 1,
+    "emoji": "💫",
+    "mechanic": "iron_halo"
+  },
+  {
+    "id": "fund_reaver",
+    "name": "掠费魔",
+    "maxHp": 1000,
+    "defense": 4,
+    "speed": 0.53,
+    "damage": 19,
+    "barrierDamage": 1,
+    "emoji": "💰",
+    "mechanic": "fund_siphon"
+  },
+  {
+    "id": "necromancer",
+    "name": "唤尸祭司",
+    "maxHp": 1000,
+    "defense": 8,
+    "speed": 0.28,
+    "damage": 22,
+    "barrierDamage": 1,
+    "emoji": "⚰️",
+    "mechanic": "grave_caller"
+  },
+  {
+    "id": "grave_fodder",
+    "name": "尸兵",
+    "maxHp": 500,
+    "defense": 0,
+    "speed": 0.57,
+    "damage": 25,
+    "barrierDamage": 1,
+    "emoji": "🧟"
+  },
+  {
+    "id": "wrath_giant",
+    "name": "怒焰巨灵",
+    "maxHp": 2500,
+    "defense": 22,
+    "speed": 0.19,
+    "damage": 53,
+    "barrierDamage": 6,
+    "emoji": "👹",
+    "mechanic": "rage_colossus"
+  },
+  {
+    "id": "iron_behemoth",
+    "name": "不灭铁躯",
+    "maxHp": 3000,
+    "defense": 33,
+    "speed": 0.12,
+    "damage": 47,
+    "barrierDamage": 4,
+    "emoji": "🗿",
+    "mechanic": "iron_juggernaut",
+    "immuneToKnockback": true
+  },
+  {
+    "id": "mirror_wraith",
+    "name": "镜甲幽魂",
+    "maxHp": 1500,
+    "defense": 15,
+    "speed": 0.3,
+    "damage": 31,
+    "barrierDamage": 1,
+    "emoji": "🪬",
+    "mechanic": "thorn_mirror"
+  },
+  {
+    "id": "seal_eater",
+    "name": "噬印魔",
+    "maxHp": 1000,
+    "defense": 11,
+    "speed": 0.35,
+    "damage": 28,
+    "barrierDamage": 3,
+    "emoji": "🔮",
+    "mechanic": "seal_devourer"
+  },
+  {
+    "id": "phantom_lord",
+    "name": "幻影迷主",
+    "maxHp": 1500,
+    "defense": 17,
+    "speed": 0.32,
+    "damage": 37,
+    "barrierDamage": 3,
+    "emoji": "👻",
+    "mechanic": "void_mimic"
+  },
+  {
+    "id": "mimic_shade",
+    "name": "幻影分身",
+    "maxHp": 500,
+    "defense": 7,
+    "speed": 0.42,
+    "damage": 28,
+    "barrierDamage": 1,
+    "emoji": "💨"
+  },
+  {
+    "id": "dread_warden",
+    "name": "惧咒监军",
+    "maxHp": 1000,
+    "defense": 10,
+    "speed": 0.29,
+    "damage": 25,
+    "barrierDamage": 1,
+    "emoji": "🤐",
+    "mechanic": "dread_warden"
+  },
+  {
+    "id": "ash_phoenix",
+    "name": "涅槃炎凰",
+    "maxHp": 2000,
+    "defense": 14,
+    "speed": 0.31,
+    "damage": 37,
+    "barrierDamage": 3,
+    "emoji": "🔥",
+    "mechanic": "phoenix_rebirth"
+  },
+  {
+    "id": "rift_grabber",
+    "name": "裂隙摄念怪",
+    "maxHp": 1500,
+    "defense": 11,
+    "speed": 0.33,
+    "damage": 31,
+    "barrierDamage": 1,
+    "emoji": "🌀",
+    "mechanic": "rift_grabber"
+  },
+  {
+    "id": "void_devourer",
+    "name": "虚空噬能兽",
+    "maxHp": 2000,
+    "defense": 19,
+    "speed": 0.22,
+    "damage": 28,
+    "barrierDamage": 1,
+    "emoji": "🕳️",
+    "mechanic": "void_suppress"
+  },
+  {
+    "id": "coin_curse",
+    "name": "破财咒灵",
+    "maxHp": 1000,
+    "defense": 7,
+    "speed": 0.44,
+    "damage": 22,
+    "barrierDamage": 1,
+    "emoji": "💸",
+    "mechanic": "coin_curse"
+  },
+  {
+    "id": "dimension_hopper",
+    "name": "次元跳虫",
+    "maxHp": 1000,
+    "defense": 8,
+    "speed": 0.57,
+    "damage": 34,
+    "barrierDamage": 3,
+    "emoji": "🦋",
+    "mechanic": "dimension_hopper"
+  },
+  {
+    "id": "skill_jammer",
+    "name": "断法妖僧",
+    "maxHp": 1500,
+    "defense": 12,
+    "speed": 0.28,
+    "damage": 25,
+    "barrierDamage": 1,
+    "emoji": "📿",
+    "mechanic": "skill_jammer"
+  },
+  {
+    "id": "parasite",
+    "name": "寄生蝨",
+    "maxHp": 1000,
+    "defense": 5,
+    "speed": 0.55,
+    "damage": 18,
+    "barrierDamage": 1,
+    "emoji": "🔴",
+    "mechanic": "parasite"
+  },
+  {
+    "id": "tunnel_mole",
+    "name": "裂地鼹",
+    "maxHp": 1000,
+    "defense": 10,
+    "speed": 0.30,
+    "damage": 40,
+    "barrierDamage": 2,
+    "emoji": "🟠",
+    "mechanic": "tunnel_mole"
+  },
+  {
+    "id": "thorn_turtle",
+    "name": "反甲玄龟",
+    "maxHp": 3000,
+    "defense": 35,
+    "speed": 0.18,
+    "damage": 25,
+    "barrierDamage": 2,
+    "emoji": "🟡",
+    "mechanic": "thorn_turtle"
+  },
+  {
+    "id": "banner_bearer",
+    "name": "分阵旗手",
+    "maxHp": 1500,
+    "defense": 20,
+    "speed": 0.28,
+    "damage": 15,
+    "barrierDamage": 1,
+    "emoji": "🔵",
+    "mechanic": "banner_bearer"
+  },
+  {
+    "id": "time_worm",
+    "name": "噬时蠕虫",
+    "maxHp": 1500,
+    "defense": 12,
+    "speed": 0.22,
+    "damage": 35,
+    "barrierDamage": 1,
+    "emoji": "🟣",
+    "mechanic": "time_worm"
+  },
+  {
+    "id": "frenzy_shaman",
+    "name": "狂化萨满",
+    "maxHp": 1000,
+    "defense": 8,
+    "speed": 0.40,
+    "damage": 50,
+    "barrierDamage": 1,
+    "emoji": "🟤",
+    "mechanic": "frenzy_shaman"
+  },
+  {
+    "id": "gold_devourer",
+    "name": "饕餮·噬金兽",
+    "maxHp": 1500, "defense": 15, "speed": 0.22, "damage": 30, "barrierDamage": 2,
+    "emoji": "👹", "mechanic": "gold_devourer"
+  },
+  {
+    "id": "fund_sealer",
+    "name": "禁言·封口令",
+    "maxHp": 1200, "defense": 10, "speed": 0.28, "damage": 22, "barrierDamage": 1,
+    "emoji": "🔇", "mechanic": "fund_sealer"
+  },
+  {
+    "id": "bankrupt",
+    "name": "自爆·破产怪",
+    "maxHp": 600, "defense": 5, "speed": 0.45, "damage": 28, "barrierDamage": 1,
+    "emoji": "💥", "mechanic": "bankrupt"
+  },
+  {
+    "id": "plague_god",
+    "name": "瘟神·绝生使",
+    "maxHp": 1800, "defense": 18, "speed": 0.20, "damage": 35, "barrierDamage": 2,
+    "emoji": "☠️", "mechanic": "plague_god"
+  },
+  {
+    "id": "nightmare",
+    "name": "梦魇·噬魂妖",
+    "maxHp": 900, "defense": 8, "speed": 0.35, "damage": 0, "barrierDamage": 1,
+    "emoji": "👻", "mechanic": "nightmare"
+  },
+  {
+    "id": "decay_beast",
+    "name": "腐化·衰变兽",
+    "maxHp": 1100, "defense": 12, "speed": 0.30, "damage": 40, "barrierDamage": 2,
+    "emoji": "🦠", "mechanic": "decay_beast"
+  },
+  {
+    "id": "blood_curse",
+    "name": "血咒·反噬灵",
+    "maxHp": 1000, "defense": 10, "speed": 0.32, "damage": 25, "barrierDamage": 1,
+    "emoji": "🔮", "mechanic": "blood_curse"
+  },
+  {
+    "id": "thunder_god",
+    "name": "天罚·雷公",
+    "maxHp": 1400, "defense": 14, "speed": 0.24, "damage": 45, "barrierDamage": 2,
+    "emoji": "⚡", "mechanic": "thunder_god"
+  },
+  {
+    "id": "void_gate",
+    "name": "深渊·虚空门",
+    "maxHp": 2000, "defense": 20, "speed": 0.12, "damage": 18, "barrierDamage": 1,
+    "emoji": "🕳️", "mechanic": "void_gate"
+  },
+  {
+    "id": "shadow_blade",
+    "name": "暗杀·影刃",
+    "maxHp": 550, "defense": 5, "speed": 0.55, "damage": 42, "barrierDamage": 1,
+    "emoji": "🗡️", "mechanic": "shadow_blade"
+  },
+  {
+    "id": "web_spider",
+    "name": "蛛网·缚灵蛛",
+    "maxHp": 950, "defense": 10, "speed": 0.30, "damage": 22, "barrierDamage": 1,
+    "emoji": "🕷️", "mechanic": "web_spider"
+  },
+  {
+    "id": "dark_suppressor",
+    "name": "深渊·无光者",
+    "maxHp": 1600, "defense": 16, "speed": 0.22, "damage": 32, "barrierDamage": 2,
+    "emoji": "🌫️", "mechanic": "dark_suppressor"
+  },
+  {
+    "id": "void_spirit",
+    "name": "虚无·空灵体",
+    "maxHp": 700, "defense": 8, "speed": 0.38, "damage": 38, "barrierDamage": 1,
+    "emoji": "🌀", "mechanic": "void_spirit"
+  },
+  {
+    "id": "mirror_shield",
+    "name": "镜盾·反射卫",
+    "maxHp": 2200, "defense": 25, "speed": 0.16, "damage": 28, "barrierDamage": 2,
+    "emoji": "🛡️", "mechanic": "mirror_shield"
+  },
+  {
+    "id": "magnet_drake",
+    "name": "磁暴·牵引兽",
+    "maxHp": 1300, "defense": 14, "speed": 0.26, "damage": 35, "barrierDamage": 2,
+    "emoji": "🧲", "mechanic": "magnet_drake"
+  },
+  {
+    "id": "mirror_phantom",
+    "name": "幻象·镜花水月",
+    "maxHp": 0, "defense": 0, "speed": 0.30, "damage": 0, "barrierDamage": 1,
+    "emoji": "🪞", "mechanic": "mirror_phantom"
+  },
+  {
+    "id": "time_rewinder",
+    "name": "时空·回溯者",
+    "maxHp": 1700, "defense": 18, "speed": 0.22, "damage": 30, "barrierDamage": 2,
+    "emoji": "⏳", "mechanic": "time_rewinder"
+  },
+  {
+    "id": "possessor",
+    "name": "夺舍·附体魔",
+    "maxHp": 800, "defense": 8, "speed": 0.42, "damage": 20, "barrierDamage": 1,
+    "emoji": "🧠", "mechanic": "possessor"
+  },
+  {
+    "id": "qin_shihuang",
+    "name": "始皇·祖龙",
+    "maxHp": 35000, "defense": 200, "speed": 0.45, "damage": 800, "barrierDamage": 25,
+    "emoji": "👑", "mechanic": "qin_shihuang", "immuneToKnockback": true
+  },
+  {
+    "id": "jiu_ding",
+    "name": "九鼎·镇国神器",
+    "maxHp": 40000, "defense": 120, "speed": 0, "damage": 0, "barrierDamage": 0,
+    "emoji": "🏛️", "mechanic": "jiu_ding"
+  },
+  {
+    "id": "chi_you",
+    "name": "蚩尤·兵主",
+    "maxHp": 22000, "defense": 140, "speed": 0.35, "damage": 600, "barrierDamage": 18,
+    "emoji": "⚰️", "mechanic": "chi_you"
+  },
+  {
+    "id": "death_reaper",
+    "name": "死神·收割者",
+    "maxHp": 10000, "defense": 80, "speed": 0.50, "damage": 400, "barrierDamage": 8,
+    "emoji": "💀", "mechanic": "death_reaper", "immuneToKnockback": true
+  },
+  {
+    "id": "time_freezer",
+    "name": "永劫·时停者",
+    "maxHp": 18000, "defense": 100, "speed": 0.30, "damage": 450, "barrierDamage": 12,
+    "emoji": "⏳", "mechanic": "time_freezer"
+  },
+  {
+    "id": "asura_king",
+    "name": "修罗·百战王",
+    "maxHp": 14000, "defense": 0, "speed": 0.40, "damage": 320, "barrierDamage": 10,
+    "emoji": "🥋", "mechanic": "asura_king"
+  },
+  {
+    "id": "blood_moon",
+    "name": "血月·屠戮者",
+    "maxHp": 13000, "defense": 80, "speed": 0.38, "damage": 500, "barrierDamage": 12,
+    "emoji": "💢", "mechanic": "blood_moon"
+  },
+  {
+    "id": "sun_crow",
+    "name": "烈日·金乌",
+    "maxHp": 16000, "defense": 90, "speed": 0.33, "damage": 380, "barrierDamage": 9,
+    "emoji": "☀️", "mechanic": "sun_crow"
+  },
+  {
+    "id": "flood_god",
+    "name": "洪水·河伯",
+    "maxHp": 1200, "defense": 12, "speed": 0.30, "damage": 32, "barrierDamage": 2,
+    "emoji": "🌊", "mechanic": "flood_god"
+  },
+  {
+    "id": "mist_dragon",
+    "name": "迷雾·蜃龙",
+    "maxHp": 1400, "defense": 14, "speed": 0.22, "damage": 28, "barrierDamage": 2,
+    "emoji": "💨", "mechanic": "mist_dragon"
+  },
+  {
+    "id": "static_beast",
+    "name": "静电·雷兽",
+    "maxHp": 1000, "defense": 10, "speed": 0.35, "damage": 30, "barrierDamage": 1,
+    "emoji": "⚡", "mechanic": "static_beast"
+  },
+  {
+    "id": "burn_demon",
+    "name": "灼烧·炎魔",
+    "maxHp": 1100, "defense": 12, "speed": 0.32, "damage": 38, "barrierDamage": 2,
+    "emoji": "🌋", "mechanic": "burn_demon"
+  },
+  {
+    "id": "frost_imp",
+    "name": "霜降·冰妖",
+    "maxHp": 1000, "defense": 10, "speed": 0.28, "damage": 26, "barrierDamage": 1,
+    "emoji": "🧊", "mechanic": "frost_imp"
+  },
+  {
+    "id": "curse_shaman",
+    "name": "诅咒·巫蛊师",
+    "maxHp": 950, "defense": 10, "speed": 0.30, "damage": 24, "barrierDamage": 1,
+    "emoji": "🕸️", "mechanic": "curse_shaman"
+  },
+  {
+    "id": "iron_guardian",
+    "name": "铁壁·护阵卫",
+    "maxHp": 1800, "defense": 22, "speed": 0.20, "damage": 26, "barrierDamage": 2,
+    "emoji": "🏰", "mechanic": "iron_guardian"
+  },
+  {
+    "id": "wall_builder",
+    "name": "筑城·工事兵",
+    "maxHp": 1300, "defense": 16, "speed": 0.35, "damage": 22, "barrierDamage": 1,
+    "emoji": "🚧", "mechanic": "wall_builder"
+  },
+  {
+    "id": "inflator",
+    "name": "通胀·虚币兽",
+    "maxHp": 1600, "defense": 14, "speed": 0.25, "damage": 26, "barrierDamage": 1,
+    "emoji": "💰", "mechanic": "inflator"
+  },
+  {
+    "id": "formation_sealer",
+    "name": "封禁·阵眼",
+    "maxHp": 1400, "defense": 18, "speed": 0.30, "damage": 20, "barrierDamage": 1,
+    "emoji": "🚫", "mechanic": "formation_sealer"
+  },
+  {
+    "id": "mirror_copier",
+    "name": "镜像·复制者",
+    "maxHp": 5000, "defense": 30, "speed": 0.40, "damage": 50, "barrierDamage": 3,
+    "emoji": "🪞", "mechanic": "mirror_copier"
+  },
+  {
+    "id": "symbiote",
+    "name": "链接·共生体",
+    "maxHp": 2000, "defense": 15, "speed": 0.35, "damage": 30, "barrierDamage": 2,
+    "emoji": "🔗", "mechanic": "symbiote"
+  },
+  {
+    "id": "curse_monolith",
+    "name": "反转·诅咒碑",
+    "maxHp": 5000, "defense": 25, "speed": 0.15, "damage": 0, "barrierDamage": 0,
+    "emoji": "🌀", "mechanic": "curse_monolith"
+  },
+  {
+    "id": "splitter",
+    "name": "分裂·增殖王",
+    "maxHp": 3000, "defense": 20, "speed": 0.35, "damage": 55, "barrierDamage": 3,
+    "emoji": "💥", "mechanic": "splitter"
+  },
+  {
+    "id": "silence_monolith",
+    "name": "沉默·禁技碑",
+    "maxHp": 5000, "defense": 25, "speed": 0.15, "damage": 0, "barrierDamage": 0,
+    "emoji": "🔕", "mechanic": "silence_monolith"
+  },
+  {
+    "id": "golden_arhat",
+    "name": "无敌·金身罗汉",
+    "maxHp": 4000, "defense": 40, "speed": 0.30, "damage": 60, "barrierDamage": 4,
+    "emoji": "✨", "mechanic": "golden_arhat"
+  },
+  {
+    "id": "ultimate_dragon",
+    "name": "融合·终极龙",
+    "maxHp": 20000, "defense": 60, "speed": 0.35, "damage": 400, "barrierDamage": 10,
+    "emoji": "🐲", "mechanic": "ultimate_dragon"
+  }
+]

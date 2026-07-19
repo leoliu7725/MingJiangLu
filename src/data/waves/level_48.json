@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "triggerAtMs": 8000, "spawns": [{ "enemyId": "jiu_ding", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "flood_god", "row": 1, "count": 2, "intervalMs": 600 }, { "enemyId": "flood_god", "row": 3, "count": 2, "intervalMs": 600 }]},
+  { "id": "w2", "triggerAtMs": 35000, "spawns": [{ "enemyId": "iron_guardian", "row": 0, "count": 2, "intervalMs": 800 }, { "enemyId": "iron_guardian", "row": 4, "count": 2, "intervalMs": 800 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 500 }]},
+  { "id": "w3", "triggerAtMs": 70000, "spawns": [{ "enemyId": "chi_you", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "curse_shaman", "row": 0, "count": 2, "intervalMs": 800 }, { "enemyId": "curse_shaman", "row": 4, "count": 2, "intervalMs": 800 }]},
+  { "id": "w4", "triggerAtMs": 108000, "spawns": [{ "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "burn_demon", "row": 1, "count": 3, "intervalMs": 400 }, { "enemyId": "frost_imp", "row": 3, "count": 2, "intervalMs": 800 }]},
+  { "id": "w5", "triggerAtMs": 148000, "spawns": [{ "enemyId": "asura_king", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "wall_builder", "row": 0, "count": 3, "intervalMs": 500 }, { "enemyId": "static_beast", "row": 2, "count": 2, "intervalMs": 500 }]},
+  { "id": "w6", "triggerAtMs": 188000, "spawns": [{ "enemyId": "sun_crow", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "sun_crow", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }]},
+  { "id": "w7", "triggerAtMs": 225000, "spawns": [{ "enemyId": "blood_moon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "formation_sealer", "row": 1, "count": 3, "intervalMs": 400 }, { "enemyId": "inflator", "row": 3, "count": 2, "intervalMs": 1000 }]},
+  { "id": "w8", "triggerAtMs": 260000, "spawns": [{ "enemyId": "war_elephant", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "time_freezer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "war_elephant", "row": 4, "count": 2, "intervalMs": 0 }]},
+  { "id": "w9", "triggerAtMs": 290000, "spawns": [{ "enemyId": "chi_you", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "void_stalker", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "void_stalker", "row": 4, "count": 3, "intervalMs": 400 }]}
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "triggerAtMs": 10000, "spawns": [{ "enemyId": "qin_shihuang", "row": 1, "count": 1, "intervalMs": 0 }]},
+  { "id": "w2", "triggerAtMs": 40000, "spawns": [{ "enemyId": "blood_moon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "sun_crow", "row": 0, "count": 2, "intervalMs": 2000 }, { "enemyId": "sun_crow", "row": 4, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w3", "triggerAtMs": 75000, "spawns": [{ "enemyId": "flood_god", "row": 0, "count": 2, "intervalMs": 500 }, { "enemyId": "iron_guardian", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "flood_god", "row": 4, "count": 2, "intervalMs": 500 }]},
+  { "id": "w4", "triggerAtMs": 112000, "spawns": [{ "enemyId": "time_freezer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "curse_shaman", "row": 1, "count": 3, "intervalMs": 500 }, { "enemyId": "curse_shaman", "row": 3, "count": 3, "intervalMs": 500 }]},
+  { "id": "w5", "triggerAtMs": 150000, "spawns": [{ "enemyId": "asura_king", "row": 0, "count": 2, "intervalMs": 2000 }, { "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "asura_king", "row": 4, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w6", "triggerAtMs": 190000, "spawns": [{ "enemyId": "death_reaper", "row": 2, "count": 2, "intervalMs": 5000 }, { "enemyId": "siege_ram", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "siege_ram", "row": 4, "count": 2, "intervalMs": 0 }]},
+  { "id": "w7", "triggerAtMs": 228000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "burn_demon", "row": 0, "count": 4, "intervalMs": 300 }, { "enemyId": "frost_imp", "row": 4, "count": 3, "intervalMs": 500 }]},
+  { "id": "w8", "triggerAtMs": 260000, "spawns": [{ "enemyId": "qin_shihuang", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "void_stalker", "row": 0, "count": 3, "intervalMs": 300 }, { "enemyId": "void_stalker", "row": 4, "count": 3, "intervalMs": 300 }]},
+  { "id": "w9", "triggerAtMs": 290000, "spawns": [{ "enemyId": "blood_moon", "row": 0, "count": 2, "intervalMs": 1000 }, { "enemyId": "sun_crow", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "blood_moon", "row": 4, "count": 2, "intervalMs": 1000 }, { "enemyId": "wrath_giant", "row": 2, "count": 2, "intervalMs": 2000 }]}
+]

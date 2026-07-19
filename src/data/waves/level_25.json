@@ -1,0 +1,50 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [
+    { "enemyId": "frenzy_shaman", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "berserker", "row": 2, "count": 6, "intervalMs": 400 },
+    { "enemyId": "frenzy_shaman", "row": 3, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w2", "triggerAtMs": 22000, "spawns": [
+    { "enemyId": "thorn_turtle", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "armored", "row": 1, "count": 4, "intervalMs": 600 },
+    { "enemyId": "armored", "row": 3, "count": 4, "intervalMs": 600 }
+  ]},
+  { "id": "w3", "triggerAtMs": 50000, "spawns": [
+    { "enemyId": "frenzy_shaman", "row": 0, "count": 2, "intervalMs": 0 },
+    { "enemyId": "raider", "row": 2, "count": 8, "intervalMs": 350 },
+    { "enemyId": "frenzy_shaman", "row": 4, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w4", "triggerAtMs": 80000, "spawns": [
+    { "enemyId": "thorn_turtle", "row": 0, "count": 2, "intervalMs": 0 },
+    { "enemyId": "elite_guard", "row": 2, "count": 3, "intervalMs": 800 },
+    { "enemyId": "thorn_turtle", "row": 4, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w5", "triggerAtMs": 112000, "spawns": [
+    { "enemyId": "shield_wall", "row": 2, "count": 3, "intervalMs": 1000 },
+    { "enemyId": "frenzy_shaman", "row": 1, "count": 1, "intervalMs": 0 },
+    { "enemyId": "frenzy_shaman", "row": 3, "count": 1, "intervalMs": 0 }
+  ]},
+  { "id": "w6", "triggerAtMs": 145000, "spawns": [
+    { "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "frenzy_shaman", "row": 0, "count": 3, "intervalMs": 500 },
+    { "enemyId": "berserker", "row": 2, "count": 5, "intervalMs": 400 }
+  ]},
+  { "id": "w7", "triggerAtMs": 178000, "spawns": [
+    { "enemyId": "thorn_turtle", "row": 1, "count": 3, "intervalMs": 0 },
+    { "enemyId": "war_elephant", "row": 2, "count": 1, "intervalMs": 0 },
+    { "enemyId": "thorn_turtle", "row": 3, "count": 3, "intervalMs": 0 },
+    { "enemyId": "frenzy_shaman", "row": 2, "count": 2, "intervalMs": 1500 }
+  ]},
+  { "id": "w8", "triggerAtMs": 210000, "spawns": [
+    { "enemyId": "iron_pagoda", "row": 0, "count": 2, "intervalMs": 0 },
+    { "enemyId": "wrath_giant", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "frenzy_shaman", "row": 2, "count": 2, "intervalMs": 2000 },
+    { "enemyId": "iron_pagoda", "row": 4, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w9", "triggerAtMs": 240000, "spawns": [
+    { "enemyId": "thorn_turtle", "row": 0, "count": 2, "intervalMs": 0 },
+    { "enemyId": "frenzy_shaman", "row": 2, "count": 3, "intervalMs": 0 },
+    { "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "thorn_turtle", "row": 4, "count": 2, "intervalMs": 0 }
+  ]}
+]

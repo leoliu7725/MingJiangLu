@@ -1,0 +1,947 @@
+[
+  {
+    "id": "tun_tian",
+    "name": "屯田吏",
+    "title": "开源屯田",
+    "role": "supplier",
+    "emoji": "🌾",
+    "baseDeployCost": 65,
+    "upgradeCostPerLevel": 50,
+    "maxHp": 220,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 0,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 0,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "专司屯田筹粮，不擅厮杀，却能源源不断为前线输送战费。开局优先放置。",
+    "skills": [
+      {
+        "id": "tun_open_funds",
+        "name": "开源屯田",
+        "description": "每 10 秒产出 15 战费。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 10000
+      },
+      {
+        "id": "tun_efficient",
+        "name": "富国策",
+        "description": "3 级解锁：产费间隔缩短 20%，单次 +5 战费。",
+        "unlockLevel": 3,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "yue_fei",
+    "name": "岳飞",
+    "title": "抗金名将",
+    "role": "general",
+    "emoji": "⚔️",
+    "baseDeployCost": 105,
+    "upgradeCostPerLevel": 80,
+    "maxHp": 920,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 204,
+      "attackIntervalMs": 1500,
+      "attackRangeCols": 4,
+      "attackAoe": false
+    },
+    "bio": "南宋名将，精忠报国。一刀 204 伤，正面破阵极猛。",
+    "skills": [
+      {
+        "id": "yue_charge",
+        "name": "精忠冲锋",
+        "description": "前方 3 格内对单体造成普攻 130% 伤害，冷却 4 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 4000
+      },
+      {
+        "id": "yue_morale",
+        "name": "岳家军魂",
+        "description": "3 级解锁：普攻伤害 +20%。",
+        "unlockLevel": 3,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "guan_yu",
+    "name": "关羽",
+    "title": "武圣",
+    "role": "general",
+    "emoji": "🐉",
+    "baseDeployCost": 125,
+    "upgradeCostPerLevel": 100,
+    "maxHp": 1050,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 28,
+      "attackIntervalMs": 1800,
+      "attackRangeCols": 2,
+      "attackAoe": true
+    },
+    "bio": "蜀汉名将，威震华夏。高血量挡阵，适合守要道。",
+    "skills": [
+      {
+        "id": "guan_cleave",
+        "name": "青龙斩",
+        "description": "前方 2 格横扫额外 35 伤害。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 3500
+      }
+    ]
+  },
+  {
+    "id": "su_shi",
+    "name": "苏轼",
+    "title": "东坡居士",
+    "role": "scholar",
+    "emoji": "🍜",
+    "baseDeployCost": 90,
+    "upgradeCostPerLevel": 70,
+    "maxHp": 280,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 0,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 0,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "北宋文豪，亦懂庖厨。不擅正面厮杀，却以美食惑敌，令敌军倒戈。",
+    "skills": [
+      {
+        "id": "su_gourmet_charm",
+        "name": "东坡美食",
+        "description": "每 10 秒在前方一格放置菜肴。敌军食用后被魅惑，掉头攻击己方。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 10000
+      },
+      {
+        "id": "su_feast",
+        "name": "满汉全席",
+        "description": "3 级解锁：菜肴间隔缩短 20%，魅惑 +2 秒。",
+        "unlockLevel": 3,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "zhuge_liang",
+    "name": "诸葛亮",
+    "title": "卧龙先生",
+    "role": "strategist",
+    "emoji": "🪶",
+    "baseDeployCost": 115,
+    "upgradeCostPerLevel": 90,
+    "maxHp": 320,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 50,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 4,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "蜀汉丞相，运筹帷幄。以控场与减速牵制敌军，为名将创造输出空间。",
+    "skills": [
+      {
+        "id": "zhuge_wind",
+        "name": "借东风",
+        "description": "前方 4 格敌人移速 -45%，持续 3 秒，冷却 8 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 6500
+      }
+    ]
+  },
+  {
+    "id": "qin_soldier",
+    "name": "秦锐士",
+    "title": "大秦士卒",
+    "role": "soldier",
+    "emoji": "🛡️",
+    "baseDeployCost": 50,
+    "upgradeCostPerLevel": 40,
+    "maxHp": 1200,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 0,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 5,
+      "attackAoe": false
+    },
+    "bio": "普通精锐步兵，造价低廉，适合前期铺阵挡路。",
+    "skills": [
+      {
+        "id": "qin_volley",
+        "name": "弩箭齐射",
+        "description": "1 级解锁：同行远程 60 伤/2 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 2000
+      }
+    ]
+  },
+  {
+    "id": "hua_mulan",
+    "name": "花木兰",
+    "title": "代父从军",
+    "role": "general",
+    "emoji": "👧🏻",
+    "baseDeployCost": 98,
+    "upgradeCostPerLevel": 75,
+    "maxHp": 950,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 24,
+      "attackIntervalMs": 1200,
+      "attackRangeCols": 4,
+      "attackAoe": false
+    },
+    "bio": "巾帼名将，弓马娴熟。攻速快、造价适中，适合补输出位。",
+    "skills": [
+      {
+        "id": "hua_ambush",
+        "name": "木兰伏击",
+        "description": "前方 2 格内对单体造成 40 额外伤害，冷却 1.5秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 1500
+      }
+    ]
+  },
+  {
+    "id": "zhang_liao",
+    "name": "张辽",
+    "title": "威震逍遥",
+    "role": "general",
+    "emoji": "🐎",
+    "baseDeployCost": 120,
+    "upgradeCostPerLevel": 95,
+    "maxHp": 1050,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 30,
+      "attackIntervalMs": 1600,
+      "attackRangeCols": 3,
+      "attackAoe": false
+    },
+    "bio": "曹魏名将，善以少胜多。高血量挡阵，技能可震慑整行敌军。",
+    "skills": [
+      {
+        "id": "zhang_terror",
+        "name": "威震逍遥",
+        "description": "同行前方 5 格敌军移速 -50%，持续 3 秒，冷却 7 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 5500
+      }
+    ]
+  },
+  {
+    "id": "bai_qi",
+    "name": "白起",
+    "title": "杀神",
+    "role": "general",
+    "emoji": "💀",
+    "baseDeployCost": 135,
+    "upgradeCostPerLevel": 110,
+    "maxHp": 1500,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 40,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 3,
+      "attackAoe": false
+    },
+    "bio": "战国秦将，攻无不克。单体爆发极高，专治铁甲与高血量敌军。",
+    "skills": [
+      {
+        "id": "bai_massacre",
+        "name": "长平诛敌",
+        "description": "前方 3 格内对单体造成 70 额外伤害，冷却 2.5 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 1000
+      }
+    ]
+  },
+  {
+    "id": "han_xin",
+    "name": "韩信",
+    "title": "兵仙",
+    "role": "strategist",
+    "emoji": "🎖️",
+    "baseDeployCost": 110,
+    "upgradeCostPerLevel": 85,
+    "maxHp": 300,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 12,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 5,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "汉初兵仙，善以谋破敌。背水一战可令全场敌军迟缓，为全线创造窗口。",
+    "skills": [
+      {
+        "id": "han_desperate",
+        "name": "背水一战",
+        "description": "全场敌军移速 -35%，持续 3 秒，冷却 12 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 9000
+      }
+    ]
+  },
+  {
+    "id": "bian_que",
+    "name": "扁鹊",
+    "title": "神医",
+    "role": "scholar",
+    "emoji": "☠️",
+    "baseDeployCost": 95,
+    "upgradeCostPerLevel": 72,
+    "maxHp": 260,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 10,
+      "attackIntervalMs": 2200,
+      "attackRangeCols": 3,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "战国名医，以毒攻敌。不擅肉搏，却能让敌军持续中毒失血，越拖越弱。",
+    "skills": [
+      {
+        "id": "bian_poison",
+        "name": "鸩羽剧毒",
+        "description": "前方 3 格敌军中毒，每秒持续伤害 5 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 5500
+      }
+    ]
+  },
+  {
+    "id": "zhang_liang",
+    "name": "张良",
+    "title": "谋圣",
+    "role": "strategist",
+    "emoji": "🪤",
+    "baseDeployCost": 100,
+    "upgradeCostPerLevel": 78,
+    "maxHp": 290,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 0,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 0,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "汉初谋圣，布设机括陷阱。敌军踩中即受重创并被冻结，与苏轼美食、屯田产费完全不同。",
+    "skills": [
+      {
+        "id": "zhang_trap",
+        "name": "圯上设伏",
+        "description": "前方一格埋设陷阱：触发爆发伤害并冻结 2.5 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 7000
+      }
+    ]
+  },
+  {
+    "id": "lian_po",
+    "name": "廉颇",
+    "title": "赵国老将",
+    "role": "soldier",
+    "emoji": "🦔",
+    "baseDeployCost": 115,
+    "upgradeCostPerLevel": 88,
+    "maxHp": 1750,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 16,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 1,
+      "attackAoe": false,
+      "thornsPerSec": 30
+    },
+    "bio": "赵国宿将，皮糙肉厚。敌军啃咬他时会被尖刺反伤，专克攻城槌等硬啃单位。",
+    "skills": [
+      {
+        "id": "lian_stand",
+        "name": "老当益壮",
+        "description": "1 级解锁：反伤 +30%。",
+        "unlockLevel": 1,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "hua_tuo",
+    "name": "华佗",
+    "title": "外科圣手",
+    "role": "scholar",
+    "emoji": "💊",
+    "baseDeployCost": 108,
+    "upgradeCostPerLevel": 82,
+    "maxHp": 300,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 0,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 0,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "东汉神医，妙手回春。定期治疗同行受伤友军，是阵容里唯一的奶妈。",
+    "skills": [
+      {
+        "id": "hua_heal",
+        "name": "青囊济世",
+        "description": "每 8 秒治疗同行生命最低友军。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 6500
+      }
+    ]
+  },
+  {
+    "id": "li_guang",
+    "name": "李广",
+    "title": "飞将军",
+    "role": "general",
+    "emoji": "🏹",
+    "baseDeployCost": 118,
+    "upgradeCostPerLevel": 92,
+    "maxHp": 480,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 22,
+      "attackIntervalMs": 1400,
+      "attackRangeCols": 5,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "西汉飞将军，箭法绝伦。技能不增伤，而是将敌军击退数格，打乱冲锋节奏。",
+    "skills": [
+      {
+        "id": "li_push",
+        "name": "射石没羽",
+        "description": "前方 3 格敌军被击退约 1.2 格，冷却 3 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 3000
+      }
+    ]
+  },
+  {
+    "id": "sun_bin",
+    "name": "孙膑",
+    "title": "兵法大家",
+    "role": "strategist",
+    "emoji": "📜",
+    "baseDeployCost": 112,
+    "upgradeCostPerLevel": 86,
+    "maxHp": 310,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 13,
+      "attackIntervalMs": 2100,
+      "attackRangeCols": 4,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "战国兵家，围魏救赵。标记敌首削弱其护甲，全队对该目标伤害更高，专治盾墙铁甲。",
+    "skills": [
+      {
+        "id": "sun_mark",
+        "name": "围魏救赵",
+        "description": "标记前方首要目标，降低其护甲 6 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 6000
+      }
+    ]
+  },
+  {
+    "id": "zhao_yun",
+    "name": "赵云",
+    "title": "常山赵子龙",
+    "role": "general",
+    "emoji": "🐴",
+    "baseDeployCost": 122,
+    "upgradeCostPerLevel": 94,
+    "maxHp": 1000,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 26,
+      "attackIntervalMs": 1300,
+      "attackRangeCols": 7,
+      "attackAoe": false,
+      "attackAllRows": true,
+      "attackInfiniteRange": true
+    },
+    "bio": "蜀汉名将，七进七出。射程无限、全屏索敌——身后身侧任意行皆可刺，被啃时照打；离封印最近者优先。",
+    "skills": [
+      {
+        "id": "zhao_strike",
+        "name": "龙胆突刺",
+        "description": "全屏单体追加伤害（满级 180；含身后与啃咬中的目标），同列敌军额外受到 45% 溅射。冷却 0.7 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 700
+      }
+    ]
+  },
+  {
+    "id": "xiang_yu",
+    "name": "项羽",
+    "title": "西楚霸王",
+    "role": "general",
+    "emoji": "👑",
+    "baseDeployCost": 142,
+    "upgradeCostPerLevel": 115,
+    "maxHp": 1150,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 38,
+      "attackIntervalMs": 1900,
+      "attackRangeCols": 2,
+      "attackAoe": true
+    },
+    "bio": "力拔山兮气盖世。霸王震击整行敌军并击退，正面碾压硬血怪。",
+    "skills": [
+      {
+        "id": "xiang_quake",
+        "name": "霸王震",
+        "description": "同行前方 4 格敌军受到伤害并被击退，冷却 4.5 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 3800
+      }
+    ]
+  },
+  {
+    "id": "li_bai",
+    "name": "李白",
+    "title": "诗仙剑客",
+    "role": "scholar",
+    "emoji": "🍶",
+    "baseDeployCost": 118,
+    "upgradeCostPerLevel": 88,
+    "maxHp": 340,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 18,
+      "attackIntervalMs": 1800,
+      "attackRangeCols": 4,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "盛唐诗仙，醉剑穿云。五路齐射——每行最前敌军吃真伤并致盲。",
+    "skills": [
+      {
+        "id": "li_drunken_storm",
+        "name": "醉剑穿云",
+        "description": "五路各行最前敌军受到真伤并致盲，冷却 4 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 4000
+      }
+    ]
+  },
+  {
+    "id": "meng_tian",
+    "name": "蒙恬",
+    "title": "长城守将",
+    "role": "soldier",
+    "emoji": "🏯",
+    "baseDeployCost": 128,
+    "upgradeCostPerLevel": 96,
+    "maxHp": 1200,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 18,
+      "attackIntervalMs": 2100,
+      "attackRangeCols": 2,
+      "attackAoe": false,
+      "thornsPerSec": 20
+    },
+    "bio": "秦将蒙恬，筑长城御胡。每 1.5 秒大幅自愈，配合反伤硬抗厚血怪群。",
+    "skills": [
+      {
+        "id": "meng_fortify",
+        "name": "长城固守",
+        "description": "每 1.5 秒回复自身 120 生命（升级成长更高）。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 1500
+      }
+    ]
+  },
+  {
+    "id": "da_ji",
+    "name": "妲己",
+    "title": "妖狐",
+    "role": "scholar",
+    "emoji": "🦊",
+    "baseDeployCost": 125,
+    "upgradeCostPerLevel": 98,
+    "maxHp": 270,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 12,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 4,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "九尾妖狐，倾覆战局。一行敌军集体魅惑、中毒并吃百分比真伤。",
+    "skills": [
+      {
+        "id": "daji_nine_tails",
+        "name": "九尾乱心",
+        "description": "同行前方 4 格内所有敌军：百分比真伤 + 魅惑 + 中毒，冷却 9 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 7500
+      }
+    ]
+  },
+  {
+    "id": "huo_qubing",
+    "name": "霍去病",
+    "title": "冠军侯",
+    "role": "general",
+    "emoji": "🐎",
+    "baseDeployCost": 115,
+    "upgradeCostPerLevel": 90,
+    "maxHp": 780,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 185,
+      "attackIntervalMs": 1800,
+      "attackRangeCols": 3,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "汉朝骠骑将军，封狼居胥。不挡路的轻骑兵——冲锋路径横扫，杀敌后攻速暴涨。",
+    "skills": [
+      {
+        "id": "huo_charge",
+        "name": "封狼居胥",
+        "description": "冲向最远敌人，对路径上所有敌人造成普攻 80% 伤害，冷却 5 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 5000
+      },
+      {
+        "id": "huo_kill_boost",
+        "name": "骠骑纵横",
+        "description": "击杀敌人后 2 秒内攻速翻倍。",
+        "unlockLevel": 4,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "zhou_yu",
+    "name": "周瑜",
+    "title": "江东火神",
+    "role": "strategist",
+    "emoji": "🔥",
+    "baseDeployCost": 130,
+    "upgradeCostPerLevel": 95,
+    "maxHp": 520,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 42,
+      "attackIntervalMs": 2200,
+      "attackRangeCols": 5,
+      "attackAoe": true
+    },
+    "bio": "东吴大都督，火烧赤壁。前方点燃火海——每跳持续灼烧，火中攻速提升。",
+    "skills": [
+      {
+        "id": "zhou_fire_wall",
+        "name": "火烧赤壁",
+        "description": "前方 4 格点燃地面 4 秒，每 0.5 秒造成灼烧伤害，冷却 8 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 8000
+      },
+      {
+        "id": "zhou_east_wind",
+        "name": "东风借箭",
+        "description": "灼烧期间自身攻速 +40%。",
+        "unlockLevel": 5,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "wei_qing",
+    "name": "卫青",
+    "title": "大将军",
+    "role": "general",
+    "emoji": "🛡️",
+    "baseDeployCost": 108,
+    "upgradeCostPerLevel": 85,
+    "maxHp": 1100,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 35,
+      "attackIntervalMs": 2000,
+      "attackRangeCols": 2,
+      "attackAoe": false
+    },
+    "bio": "汉朝大将军，七战七捷。同行友军加盾 + 相邻英雄护甲光环——守阵定海神针。",
+    "skills": [
+      {
+        "id": "wei_shield",
+        "name": "铁壁长城",
+        "description": "给同行所有友方英雄加盾（自身 HP 的 25%），持续 8 秒，冷却 10 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 10000
+      },
+      {
+        "id": "wei_aura",
+        "name": "车骑协防",
+        "description": "相邻友方英雄 +15 护甲。",
+        "unlockLevel": 3,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "jing_ke",
+    "name": "荆轲",
+    "title": "燕山死士",
+    "role": "soldier",
+    "emoji": "🔪",
+    "baseDeployCost": 95,
+    "upgradeCostPerLevel": 78,
+    "maxHp": 1570,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 280,
+      "attackIntervalMs": 2500,
+      "attackRangeCols": 1,
+      "attackAoe": false
+    },
+    "bio": "战国刺客，图穷匕见。Lv.1-4 技能吸血（50%→200%），Lv.5+ 自动回血，Lv.10 双开：回血400/2秒 + 吸血400%。",
+    "skills": [
+      {
+        "id": "jing_dagger",
+        "name": "图穷匕见",
+        "description": "正前方 1 格造成普攻 250% 伤害，冷却 1.5 秒。Lv.1-4 吸血，Lv.5+ 自动回血，Lv.10 双开。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 1500
+      },
+      {
+        "id": "jing_desperate",
+        "name": "壮士一去",
+        "description": "HP 低于 30% 时攻速 +50% 且免疫恐惧。5 级起吸血转为自动回血，不需命中。",
+        "unlockLevel": 4,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "diao_chan",
+    "name": "貂蝉",
+    "title": "闭月佳人",
+    "role": "scholar",
+    "emoji": "💃",
+    "baseDeployCost": 88,
+    "upgradeCostPerLevel": 72,
+    "maxHp": 380,
+    "combat": {
+      "blocks": false,
+      "attackDamage": 0,
+      "attackIntervalMs": 0,
+      "attackRangeCols": 0,
+      "attackAoe": false,
+      "immuneToBite": true
+    },
+    "bio": "三国第一美人，连环离间。魅惑敌人使之互殴——被魅惑者死亡时扩散魅惑周围敌人。",
+    "skills": [
+      {
+        "id": "diao_duel",
+        "name": "连环计",
+        "description": "魅惑 2 个敌人互相对打（优先高攻击），持续 5 秒，冷却 9 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 9000
+      },
+      {
+        "id": "diao_spread",
+        "name": "倾国倾城",
+        "description": "被魅惑的敌人死亡时，周围 2 格敌人也陷入魅惑 3 秒。",
+        "unlockLevel": 4,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "lu_ban",
+    "name": "鲁班",
+    "title": "巧圣匠师",
+    "role": "supplier",
+    "emoji": "🌀",
+    "baseDeployCost": 100,
+    "upgradeCostPerLevel": 80,
+    "maxHp": 600,
+    "combat": {
+      "blocks": true,
+      "attackDamage": 0,
+      "attackIntervalMs": 0,
+      "attackRangeCols": 0,
+      "attackAoe": false
+    },
+    "bio": "春秋工匠鼻祖，机关术无双。在同行空格放置连弩——5 级后连弩射程+2、攻击+10。",
+    "skills": [
+      {
+        "id": "luban_turret",
+        "name": "机关连弩",
+        "description": "在同行空格放置连弩（50HP/35攻/3射程/1.5秒），最多 2 台，冷却 12 秒。",
+        "unlockLevel": 1,
+        "kind": "active_interval",
+        "intervalMs": 100
+      },
+      {
+        "id": "luban_scout",
+        "name": "木鸢侦察",
+        "description": "连弩射程 +2，每台额外 +10 攻击。",
+        "unlockLevel": 5,
+        "kind": "passive"
+      }
+    ]
+  },
+  {
+    "id": "lv_bu", "name": "吕布", "title": "飞将", "role": "general", "emoji": "🗡️",
+    "baseDeployCost": 140, "upgradeCostPerLevel": 110, "maxHp": 1100,
+    "combat": { "blocks": true, "attackDamage": 220, "attackIntervalMs": 1800, "attackRangeCols": 2, "attackAoe": true },
+    "bio": "三国第一猛将。每杀一敌永久+10%攻击，越战越勇，叠到后期一刀秒BOSS。",
+    "skills": [{ "id": "lv_rampage", "name": "无双乱舞", "description": "每击杀一个敌人永久+10%攻击力，无上限。", "unlockLevel": 1, "kind": "passive" }]
+  },
+  {
+    "id": "huang_zhong", "name": "黄忠", "title": "老当益壮", "role": "general", "emoji": "🏹",
+    "baseDeployCost": 110, "upgradeCostPerLevel": 85, "maxHp": 620,
+    "combat": { "blocks": false, "attackDamage": 180, "attackIntervalMs": 2000, "attackRangeCols": 7, "attackAoe": false, "immuneToBite": true },
+    "bio": "蜀汉老将，百步穿杨。射程全屏，后排安全输出。",
+    "skills": [{ "id": "huang_snipe", "name": "百步穿杨", "description": "前方7格单体追加80伤害，冷却2.5秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 2500 }]
+  },
+  {
+    "id": "zhang_jiao", "name": "张角", "title": "天公将军", "role": "strategist", "emoji": "⚡",
+    "baseDeployCost": 120, "upgradeCostPerLevel": 90, "maxHp": 400,
+    "combat": { "blocks": false, "attackDamage": 15, "attackIntervalMs": 2500, "attackRangeCols": 5, "attackAoe": false, "immuneToBite": true },
+    "bio": "黄巾领袖，太平道创始人。每5秒雷劈3敌，真伤无视护甲。",
+    "skills": [{ "id": "zhang_thunder", "name": "黄天雷罚", "description": "随机劈3个敌人各100真伤，无视护甲，冷却5秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 5000 }]
+  },
+  {
+    "id": "dian_wei", "name": "典韦", "title": "古之恶来", "role": "soldier", "emoji": "🗿",
+    "baseDeployCost": 125, "upgradeCostPerLevel": 95, "maxHp": 3500,
+    "combat": { "blocks": true, "attackDamage": 60, "attackIntervalMs": 2200, "attackRangeCols": 1, "attackAoe": false },
+    "bio": "曹操贴身护卫，钢筋铁骨。每次受击永久+5护甲，越挨打越硬。",
+    "skills": [{ "id": "dian_iron", "name": "铁壁横练", "description": "每受一次伤害永久+5护甲，无上限。", "unlockLevel": 1, "kind": "passive" }]
+  },
+  {
+    "id": "cao_ren", "name": "曹仁", "title": "铁壁将军", "role": "soldier", "emoji": "🐢",
+    "baseDeployCost": 100, "upgradeCostPerLevel": 75, "maxHp": 2800,
+    "combat": { "blocks": true, "attackDamage": 0, "attackIntervalMs": 0, "attackRangeCols": 0, "attackAoe": false },
+    "bio": "曹魏铁壁，专司防守。自带50护甲+纯挡路，每10秒给同行友军+15护甲。",
+    "skills": [
+      { "id": "cao_shield", "name": "固若金汤", "description": "每10秒给同行所有友军+15护甲（永久叠加）。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 10000 }
+    ]
+  },
+  {
+    "id": "shen_wansan", "name": "沈万三", "title": "富可敌国", "role": "supplier", "emoji": "💰",
+    "baseDeployCost": 80, "upgradeCostPerLevel": 60, "maxHp": 200,
+    "combat": { "blocks": false, "attackDamage": 0, "attackIntervalMs": 0, "attackRangeCols": 0, "attackAoe": false, "immuneToBite": true },
+    "bio": "明朝巨商。产费速度是屯田吏2倍，满级80/次——财富自由就靠他。",
+    "skills": [
+      { "id": "shen_funds", "name": "聚宝盆", "description": "每5秒产出战费(基地18+等级×6)，3级解锁额外+15。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 5000 },
+      { "id": "shen_boost", "name": "富甲天下", "description": "3级解锁：单次产费+15。", "unlockLevel": 3, "kind": "passive" }
+    ]
+  },
+  {
+    "id": "wang_zhaojun", "name": "王昭君", "title": "落雁佳人", "role": "scholar", "emoji": "⏩",
+    "baseDeployCost": 95, "upgradeCostPerLevel": 70, "maxHp": 300,
+    "combat": { "blocks": false, "attackDamage": 0, "attackIntervalMs": 0, "attackRangeCols": 0, "attackAoe": false, "immuneToBite": true },
+    "bio": "四大美人之一，琵琶一曲安天下。全场友军加速。",
+    "skills": [{ "id": "wang_speed", "name": "琵琶急曲", "description": "全场友军+30%攻速，持续4秒，冷却8秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 8000 }]
+  },
+  {
+    "id": "ying_zheng", "name": "嬴政", "title": "始皇帝", "role": "strategist", "emoji": "🧲",
+    "baseDeployCost": 135, "upgradeCostPerLevel": 100, "maxHp": 500,
+    "combat": { "blocks": false, "attackDamage": 20, "attackIntervalMs": 2500, "attackRangeCols": 5, "attackAoe": false, "immuneToBite": true },
+    "bio": "千古一帝。召唤陶俑兵不占格子向前推进，与敌军互啃。",
+    "skills": [{ "id": "ying_terracotta", "name": "兵马俑", "description": "召唤3只陶俑兵(3000HP/100攻)从右向左推进，不占格子与敌互啃，冷却15秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 15000 }]
+  },
+  {
+    "id": "sima_yi", "name": "司马懿", "title": "冢虎", "role": "strategist", "emoji": "🔄",
+    "baseDeployCost": 125, "upgradeCostPerLevel": 90, "maxHp": 420,
+    "combat": { "blocks": false, "attackDamage": 10, "attackIntervalMs": 2200, "attackRangeCols": 5, "attackAoe": false, "immuneToBite": true },
+    "bio": "三国终结者。复制敌军为己方作战，以彼之道还施彼身。",
+    "skills": [{ "id": "sima_copy", "name": "鹰视狼顾", "description": "随机复制一个敌军50%属性为己方作战8秒，冷却6秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 6000 }]
+  },
+  {
+    "id": "zhong_kui", "name": "钟馗", "title": "捉鬼天师", "role": "scholar", "emoji": "💀",
+    "baseDeployCost": 100, "upgradeCostPerLevel": 75, "maxHp": 350,
+    "combat": { "blocks": false, "attackDamage": 40, "attackIntervalMs": 2000, "attackRangeCols": 4, "attackAoe": false, "immuneToBite": true },
+    "bio": "捉鬼天师，专收残血。每10秒秒杀一个HP<15%的敌军(BOSS无效)。",
+    "skills": [{ "id": "zhong_exorcise", "name": "捉鬼", "description": "秒杀一个HP<15%的敌军(BOSS免疫)，冷却10秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 10000 }]
+  },
+  {
+    "id": "pan_gu", "name": "盘古", "title": "开天辟地", "role": "general", "emoji": "♾️",
+    "baseDeployCost": 150, "upgradeCostPerLevel": 120, "maxHp": 2000,
+    "combat": { "blocks": true, "attackDamage": 250, "attackIntervalMs": 2000, "attackRangeCols": 2, "attackAoe": true },
+    "bio": "神话创世神。融合模式下每升1级额外+5%全属性，20级=双倍成长。",
+    "skills": [{ "id": "pan_chaos", "name": "混沌初开", "description": "融合模式下每级额外+5%全属性。普攻=250×等级倍率。", "unlockLevel": 1, "kind": "passive" }]
+  },
+  {
+    "id": "nv_wa", "name": "女娲", "title": "造人补天", "role": "supplier", "emoji": "🌟",
+    "baseDeployCost": 110, "upgradeCostPerLevel": 85, "maxHp": 400,
+    "combat": { "blocks": false, "attackDamage": 0, "attackIntervalMs": 0, "attackRangeCols": 0, "attackAoe": false, "immuneToBite": true },
+    "bio": "大地之母。每15秒给全场英雄+20%最大HP(永久叠加)，融合模式翻倍。",
+    "skills": [{ "id": "nv_bless", "name": "补天赐福", "description": "全场英雄最大HP+20%(永久叠加)，融合模式+40%，冷却15秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 15000 }]
+  },
+  {
+    "id": "huang_di", "name": "黄帝", "title": "人文初祖", "role": "general", "emoji": "🐉",
+    "baseDeployCost": 145, "upgradeCostPerLevel": 110, "maxHp": 1300,
+    "combat": { "blocks": true, "attackDamage": 180, "attackIntervalMs": 1800, "attackRangeCols": 3, "attackAoe": false },
+    "bio": "华夏始祖。每击杀一个BOSS永久+50%攻击(跨波次叠加)，越打越神。",
+    "skills": [{ "id": "huang_slayer", "name": "轩辕剑", "description": "每击杀一个BOSS永久+50%攻击，跨波次叠加。", "unlockLevel": 1, "kind": "passive" }]
+  },
+  {
+    "id": "zhu_rong", "name": "祝融", "title": "火神", "role": "strategist", "emoji": "🔥",
+    "baseDeployCost": 115, "upgradeCostPerLevel": 85, "maxHp": 380,
+    "combat": { "blocks": false, "attackDamage": 20, "attackIntervalMs": 2200, "attackRangeCols": 5, "attackAoe": false, "immuneToBite": true },
+    "bio": "火神降临。每4秒全场灼烧15真伤/秒，敌人越多总伤爆炸。",
+    "skills": [{ "id": "zhu_burn", "name": "烈火燎原", "description": "全场敌人每秒15真伤，持续4秒，冷却4秒(无缝)。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 4000 }]
+  },
+  {
+    "id": "gong_gong", "name": "共工", "title": "水神", "role": "strategist", "emoji": "🌊",
+    "baseDeployCost": 115, "upgradeCostPerLevel": 85, "maxHp": 380,
+    "combat": { "blocks": false, "attackDamage": 20, "attackIntervalMs": 2200, "attackRangeCols": 5, "attackAoe": false, "immuneToBite": true },
+    "bio": "怒撞不周山。每6秒全屏击退敌军1格，配合赵云溅射无敌。",
+    "skills": [{ "id": "gong_push", "name": "怒涛排壑", "description": "全屏所有敌军后退1格，冷却6秒。", "unlockLevel": 1, "kind": "active_interval", "intervalMs": 6000 }]
+  }
+]

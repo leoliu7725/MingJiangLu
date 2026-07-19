@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "triggerAtMs": 2500, "spawns": [{ "enemyId": "flood_god", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "curse_shaman", "row": 1, "count": 2, "intervalMs": 600 }, { "enemyId": "static_beast", "row": 3, "count": 2, "intervalMs": 600 }]},
+  { "id": "w2", "triggerAtMs": 22000, "spawns": [{ "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "iron_guardian", "row": 0, "count": 2, "intervalMs": 800 }, { "enemyId": "wall_builder", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w3", "triggerAtMs": 52000, "spawns": [{ "enemyId": "burn_demon", "row": 1, "count": 3, "intervalMs": 500 }, { "enemyId": "frost_imp", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "inflator", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w4", "triggerAtMs": 85000, "spawns": [{ "enemyId": "formation_sealer", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "flood_god", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "curse_shaman", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w5", "triggerAtMs": 120000, "spawns": [{ "enemyId": "mist_dragon", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "iron_guardian", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "burn_demon", "row": 3, "count": 3, "intervalMs": 400 }]},
+  { "id": "w6", "triggerAtMs": 158000, "spawns": [{ "enemyId": "static_beast", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "frost_imp", "row": 2, "count": 2, "intervalMs": 800 }, { "enemyId": "wall_builder", "row": 2, "count": 2, "intervalMs": 0 }]},
+  { "id": "w7", "triggerAtMs": 195000, "spawns": [{ "enemyId": "inflator", "row": 2, "count": 2, "intervalMs": 1500 }, { "enemyId": "formation_sealer", "row": 0, "count": 2, "intervalMs": 600 }, { "enemyId": "iron_guardian", "row": 2, "count": 2, "intervalMs": 1000 }]},
+  { "id": "w8", "triggerAtMs": 230000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "flood_god", "row": 0, "count": 3, "intervalMs": 300 }, { "enemyId": "curse_shaman", "row": 4, "count": 3, "intervalMs": 500 }]},
+  { "id": "w9", "triggerAtMs": 265000, "spawns": [{ "enemyId": "mist_dragon", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "burn_demon", "row": 1, "count": 4, "intervalMs": 300 }, { "enemyId": "frost_imp", "row": 3, "count": 3, "intervalMs": 500 }]}
+]

@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "elite_guard", "row": 2, "count": 2, "intervalMs": 2500 }] },
+  { "id": "w2", "triggerAtMs": 20000, "spawns": [{ "enemyId": "berserker", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "berserker", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w3", "triggerAtMs": 40000, "spawns": [{ "enemyId": "armored", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "armored", "row": 4, "count": 1, "intervalMs": 0 }] },
+  { "id": "w4", "triggerAtMs": 62000, "spawns": [{ "enemyId": "swarm", "row": 2, "count": 6, "intervalMs": 900 }] },
+  { "id": "w5", "triggerAtMs": 82000, "spawns": [{ "enemyId": "raider", "row": 0, "count": 2, "intervalMs": 1200 }, { "enemyId": "raider", "row": 4, "count": 2, "intervalMs": 1200 }] },
+  { "id": "w6", "triggerAtMs": 105000, "spawns": [{ "enemyId": "elite_guard", "row": 1, "count": 2, "intervalMs": 2000 }, { "enemyId": "berserker", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w7", "triggerAtMs": 128000, "spawns": [{ "enemyId": "armored", "row": 2, "count": 2, "intervalMs": 3500 }] },
+  { "id": "w8", "triggerAtMs": 150000, "spawns": [{ "enemyId": "berserker", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "berserker", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "berserker", "row": 4, "count": 1, "intervalMs": 1500 }] }
+]

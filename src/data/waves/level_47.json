@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "time_freezer", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "death_reaper", "row": 2, "count": 1, "intervalMs": 8000 }]},
+  { "id": "w2", "triggerAtMs": 28000, "spawns": [{ "enemyId": "void_stalker", "row": 1, "count": 2, "intervalMs": 0 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 500 }, { "enemyId": "void_stalker", "row": 3, "count": 2, "intervalMs": 0 }]},
+  { "id": "w3", "triggerAtMs": 60000, "spawns": [{ "enemyId": "time_freezer", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "time_freezer", "row": 3, "count": 1, "intervalMs": 0 }, { "enemyId": "elite_guard", "row": 2, "count": 3, "intervalMs": 600 }]},
+  { "id": "w4", "triggerAtMs": 95000, "spawns": [{ "enemyId": "death_reaper", "row": 0, "count": 2, "intervalMs": 5000 }, { "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }]},
+  { "id": "w5", "triggerAtMs": 135000, "spawns": [{ "enemyId": "time_freezer", "row": 2, "count": 2, "intervalMs": 5000 }, { "enemyId": "berserker", "row": 1, "count": 5, "intervalMs": 400 }, { "enemyId": "berserker", "row": 3, "count": 5, "intervalMs": 400 }]},
+  { "id": "w6", "triggerAtMs": 175000, "spawns": [{ "enemyId": "death_reaper", "row": 2, "count": 2, "intervalMs": 3000 }, { "enemyId": "wrath_giant", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "wrath_giant", "row": 4, "count": 2, "intervalMs": 0 }]},
+  { "id": "w7", "triggerAtMs": 215000, "spawns": [{ "enemyId": "time_freezer", "row": 0, "count": 2, "intervalMs": 3000 }, { "enemyId": "death_reaper", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "time_freezer", "row": 4, "count": 2, "intervalMs": 3000 }]},
+  { "id": "w8", "triggerAtMs": 255000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 3, "intervalMs": 0 }, { "enemyId": "death_reaper", "row": 0, "count": 3, "intervalMs": 2000 }, { "enemyId": "death_reaper", "row": 4, "count": 3, "intervalMs": 2000 }]}
+]

@@ -1,0 +1,20 @@
+[
+  { "id": "w1", "triggerAtMs": 3000, "spawns": [{ "enemyId": "void_stalker", "row": 2, "count": 2, "intervalMs": 0 }] },
+  { "id": "w2", "triggerAtMs": 18000, "spawns": [{ "enemyId": "mirror_twin", "row": 1, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_wraith", "row": 3, "count": 2, "intervalMs": 0 }] },
+  { "id": "w3", "triggerAtMs": 42000, "spawns": [{ "enemyId": "crimson_duke", "row": 2, "count": 2, "intervalMs": 1800 }] },
+  { "id": "w4", "triggerAtMs": 70000, "spawns": [{ "enemyId": "halo_captain", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "iron_behemoth", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "halo_captain", "row": 4, "count": 2, "intervalMs": 0 }] },
+  { "id": "w5", "triggerAtMs": 100000, "spawns": [{ "enemyId": "fund_reaver", "row": 0, "count": 4, "intervalMs": 600 }, { "enemyId": "seal_eater", "row": 2, "count": 3, "intervalMs": 800 }, { "enemyId": "fund_reaver", "row": 4, "count": 4, "intervalMs": 600 }] },
+  { "id": "w6", "triggerAtMs": 130000, "spawns": [{ "enemyId": "necromancer", "row": 2, "count": 3, "intervalMs": 0 }] },
+  { "id": "w7", "triggerAtMs": 160000, "spawns": [{ "enemyId": "wrath_giant", "row": 2, "count": 2, "intervalMs": 0 }] },
+  { "id": "w8", "triggerAtMs": 190000, "spawns": [
+    { "enemyId": "void_stalker", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "phantom_lord", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "crimson_duke", "row": 3, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w9", "triggerAtMs": 215000, "spawns": [
+    { "enemyId": "halo_captain", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "wrath_giant", "row": 0, "count": 1, "intervalMs": 0 },
+    { "enemyId": "dread_warden", "row": 2, "count": 2, "intervalMs": 1200 },
+    { "enemyId": "wrath_giant", "row": 4, "count": 1, "intervalMs": 0 }
+  ]}
+]

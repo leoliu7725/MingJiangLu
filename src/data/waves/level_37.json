@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "triggerAtMs": 2000, "spawns": [{ "enemyId": "possessor", "row": 2, "count": 2, "intervalMs": 500 }, { "enemyId": "mirror_phantom", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "shadow_blade", "row": 3, "count": 3, "intervalMs": 400 }]},
+  { "id": "w2", "triggerAtMs": 20000, "spawns": [{ "enemyId": "time_rewinder", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "void_gate", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "void_gate", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w3", "triggerAtMs": 50000, "spawns": [{ "enemyId": "magnet_drake", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_phantom", "row": 2, "count": 1, "intervalMs": 3000 }, { "enemyId": "web_spider", "row": 1, "count": 2, "intervalMs": 800 }]},
+  { "id": "w4", "triggerAtMs": 85000, "spawns": [{ "enemyId": "dark_suppressor", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "possessor", "row": 0, "count": 3, "intervalMs": 400 }, { "enemyId": "time_rewinder", "row": 3, "count": 1, "intervalMs": 0 }]},
+  { "id": "w5", "triggerAtMs": 122000, "spawns": [{ "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "mirror_phantom", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "blood_curse", "row": 4, "count": 2, "intervalMs": 800 }]},
+  { "id": "w6", "triggerAtMs": 162000, "spawns": [{ "enemyId": "plague_god", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "nightmare", "row": 1, "count": 3, "intervalMs": 500 }, { "enemyId": "decay_beast", "row": 3, "count": 2, "intervalMs": 600 }]},
+  { "id": "w7", "triggerAtMs": 200000, "spawns": [{ "enemyId": "time_rewinder", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "possessor", "row": 1, "count": 4, "intervalMs": 300 }, { "enemyId": "gold_devourer", "row": 2, "count": 2, "intervalMs": 1500 }]},
+  { "id": "w8", "triggerAtMs": 240000, "spawns": [{ "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "thunder_god", "row": 0, "count": 2, "intervalMs": 1000 }, { "enemyId": "mirror_phantom", "row": 2, "count": 2, "intervalMs": 0 }]},
+  { "id": "w9", "triggerAtMs": 275000, "spawns": [{ "enemyId": "void_stalker", "row": 2, "count": 3, "intervalMs": 400 }, { "enemyId": "time_rewinder", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "plague_god", "row": 2, "count": 1, "intervalMs": 0 }]}
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "triggerAtMs": 4000, "spawns": [{ "enemyId": "grappler", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "stealth_scout", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w2", "triggerAtMs": 16000, "spawns": [{ "enemyId": "raider", "row": 0, "count": 2, "intervalMs": 1500 }, { "enemyId": "raider", "row": 4, "count": 2, "intervalMs": 1500 }] },
+  { "id": "w3", "triggerAtMs": 35000, "spawns": [{ "enemyId": "assassin", "row": 2, "count": 3, "intervalMs": 1800 }] },
+  { "id": "w4", "triggerAtMs": 55000, "spawns": [{ "enemyId": "grappler", "row": 2, "count": 2, "intervalMs": 2500 }] },
+  { "id": "w5", "triggerAtMs": 78000, "spawns": [{ "enemyId": "stealth_scout", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "stealth_scout", "row": 4, "count": 1, "intervalMs": 0 }] },
+  { "id": "w6", "triggerAtMs": 105000, "spawns": [{ "enemyId": "assassin", "row": 0, "count": 2, "intervalMs": 2000 }, { "enemyId": "assassin", "row": 4, "count": 2, "intervalMs": 2000 }] },
+  { "id": "w7", "triggerAtMs": 130000, "spawns": [{ "enemyId": "grappler", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "grappler", "row": 3, "count": 1, "intervalMs": 0 }] },
+  { "id": "w8", "triggerAtMs": 160000, "spawns": [{ "enemyId": "stealth_scout", "row": 2, "count": 2, "intervalMs": 2000 }, { "enemyId": "berserker", "row": 2, "count": 1, "intervalMs": 0 }] },
+  { "id": "w9", "triggerAtMs": 185000, "spawns": [{ "enemyId": "assassin", "row": 1, "count": 2, "intervalMs": 1500 }, { "enemyId": "grappler", "row": 3, "count": 2, "intervalMs": 1500 }] }
+]

@@ -1,0 +1,10 @@
+[
+  { "id": "w1", "triggerAtMs": 5000, "spawns": [{ "enemyId": "asura_king", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "blood_moon", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "blood_moon", "row": 4, "count": 1, "intervalMs": 0 }]},
+  { "id": "w2", "triggerAtMs": 30000, "spawns": [{ "enemyId": "raider", "row": 0, "count": 6, "intervalMs": 400 }, { "enemyId": "armored", "row": 2, "count": 4, "intervalMs": 600 }, { "enemyId": "raider", "row": 4, "count": 6, "intervalMs": 400 }]},
+  { "id": "w3", "triggerAtMs": 65000, "spawns": [{ "enemyId": "sun_crow", "row": 2, "count": 1, "intervalMs": 0 }, { "enemyId": "asura_king", "row": 1, "count": 1, "intervalMs": 0 }, { "enemyId": "berserker", "row": 2, "count": 5, "intervalMs": 400 }]},
+  { "id": "w4", "triggerAtMs": 100000, "spawns": [{ "enemyId": "blood_moon", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "elite_guard", "row": 0, "count": 4, "intervalMs": 500 }, { "enemyId": "elite_guard", "row": 4, "count": 4, "intervalMs": 500 }]},
+  { "id": "w5", "triggerAtMs": 140000, "spawns": [{ "enemyId": "sun_crow", "row": 0, "count": 1, "intervalMs": 0 }, { "enemyId": "sun_crow", "row": 4, "count": 1, "intervalMs": 0 }, { "enemyId": "asura_king", "row": 2, "count": 2, "intervalMs": 2000 }]},
+  { "id": "w6", "triggerAtMs": 180000, "spawns": [{ "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "blood_moon", "row": 1, "count": 2, "intervalMs": 1000 }, { "enemyId": "blood_moon", "row": 3, "count": 2, "intervalMs": 1000 }]},
+  { "id": "w7", "triggerAtMs": 220000, "spawns": [{ "enemyId": "sun_crow", "row": 2, "count": 2, "intervalMs": 3000 }, { "enemyId": "asura_king", "row": 0, "count": 2, "intervalMs": 0 }, { "enemyId": "war_elephant", "row": 2, "count": 1, "intervalMs": 0 }]},
+  { "id": "w8", "triggerAtMs": 258000, "spawns": [{ "enemyId": "blood_moon", "row": 0, "count": 3, "intervalMs": 500 }, { "enemyId": "sun_crow", "row": 2, "count": 2, "intervalMs": 0 }, { "enemyId": "blood_moon", "row": 4, "count": 3, "intervalMs": 500 }]}
+]

@@ -1,0 +1,48 @@
+[
+  { "id": "w1", "triggerAtMs": 2500, "spawns": [
+    { "enemyId": "tunnel_mole", "row": 1, "count": 3, "intervalMs": 600 },
+    { "enemyId": "tunnel_mole", "row": 3, "count": 3, "intervalMs": 600 }
+  ]},
+  { "id": "w2", "triggerAtMs": 20000, "spawns": [
+    { "enemyId": "parasite", "row": 2, "count": 3, "intervalMs": 800 },
+    { "enemyId": "necromancer", "row": 0, "count": 1, "intervalMs": 0 },
+    { "enemyId": "necromancer", "row": 4, "count": 1, "intervalMs": 0 }
+  ]},
+  { "id": "w3", "triggerAtMs": 48000, "spawns": [
+    { "enemyId": "tunnel_mole", "row": 0, "count": 2, "intervalMs": 0 },
+    { "enemyId": "elite_guard", "row": 2, "count": 4, "intervalMs": 500 },
+    { "enemyId": "tunnel_mole", "row": 4, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w4", "triggerAtMs": 78000, "spawns": [
+    { "enemyId": "parasite", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "parasite", "row": 3, "count": 2, "intervalMs": 0 },
+    { "enemyId": "shield_wall", "row": 2, "count": 2, "intervalMs": 1000 }
+  ]},
+  { "id": "w5", "triggerAtMs": 108000, "spawns": [
+    { "enemyId": "tunnel_mole", "row": 2, "count": 4, "intervalMs": 500 },
+    { "enemyId": "necromancer", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "necromancer", "row": 3, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w6", "triggerAtMs": 140000, "spawns": [
+    { "enemyId": "war_elephant", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "parasite", "row": 0, "count": 4, "intervalMs": 500 },
+    { "enemyId": "parasite", "row": 4, "count": 4, "intervalMs": 500 }
+  ]},
+  { "id": "w7", "triggerAtMs": 175000, "spawns": [
+    { "enemyId": "tunnel_mole", "row": 0, "count": 3, "intervalMs": 400 },
+    { "enemyId": "siege_ram", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "tunnel_mole", "row": 4, "count": 3, "intervalMs": 400 },
+    { "enemyId": "parasite", "row": 2, "count": 3, "intervalMs": 1000 }
+  ]},
+  { "id": "w8", "triggerAtMs": 208000, "spawns": [
+    { "enemyId": "iron_pagoda", "row": 1, "count": 2, "intervalMs": 0 },
+    { "enemyId": "wrath_giant", "row": 2, "count": 2, "intervalMs": 0 },
+    { "enemyId": "tunnel_mole", "row": 2, "count": 3, "intervalMs": 0 },
+    { "enemyId": "iron_pagoda", "row": 3, "count": 2, "intervalMs": 0 }
+  ]},
+  { "id": "w9", "triggerAtMs": 240000, "spawns": [
+    { "enemyId": "parasite", "row": 0, "count": 4, "intervalMs": 400 },
+    { "enemyId": "tunnel_mole", "row": 2, "count": 5, "intervalMs": 300 },
+    { "enemyId": "parasite", "row": 4, "count": 4, "intervalMs": 400 }
+  ]}
+]
