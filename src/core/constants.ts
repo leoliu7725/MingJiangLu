@@ -299,40 +299,30 @@ export const UI_THEME = {
 // ========== 武器系统 ==========
 
 export const WEAPON_QUALITY_COLORS: Record<string, number> = {
-  white: 0xcccccc,
-  green: 0x66bb6a,
-  blue: 0x42a5f5,
-  purple: 0xab47bc,
-  orange: 0xff9800,
-  gold: 0xffd700,
+  white: 0xcccccc, green: 0x66bb6a, blue: 0x42a5f5, pink: 0xf06292, purple: 0xab47bc, red: 0xff5252, gold: 0xffd700,
+  darkgold: 0xff6600, epic: 0xddddff, legendary: 0xff0044,
 };
 
 export const WEAPON_QUALITY_LABELS: Record<string, string> = {
-  white: '白',
-  green: '绿',
-  blue: '蓝',
-  purple: '紫',
-  orange: '橙',
-  gold: '金',
+  white: '白', green: '绿', blue: '蓝', pink: '粉', purple: '紫', red: '红', gold: '金',
+  darkgold: '暗金', epic: '史诗', legendary: '传奇',
 };
 
 /** 物资箱掉落概率 */
 export const SUPPLY_DROP_TABLE: { quality: string; chance: number }[] = [
-  { quality: 'brown', chance: 0.40 },
   { quality: 'white', chance: 0.30 },
-  { quality: 'green', chance: 0.15 },
-  { quality: 'blue', chance: 0.08 },
-  { quality: 'purple', chance: 0.04 },
-  { quality: 'orange', chance: 0.02 },
-  { quality: 'gold', chance: 0.01 },
+  { quality: 'green', chance: 0.25 },
+  { quality: 'blue', chance: 0.18 },
+  { quality: 'pink', chance: 0.12 },
+  { quality: 'purple', chance: 0.08 },
+  { quality: 'red', chance: 0.05 },
+  { quality: 'gold', chance: 0.02 },
 ];
 
-/** 空投掉落概率（保底蓝） */
+/** 空投掉落概率（保底红/金） */
 export const AIRDROP_DROP_TABLE: { quality: string; chance: number }[] = [
-  { quality: 'blue', chance: 0.50 },
-  { quality: 'purple', chance: 0.30 },
-  { quality: 'orange', chance: 0.15 },
-  { quality: 'gold', chance: 0.05 },
+  { quality: 'red', chance: 0.70 },
+  { quality: 'gold', chance: 0.30 },
 ];
 
 // ========== 迷宫模式 ==========
@@ -348,8 +338,9 @@ export const MAZE_HERO_MAX_LIVES = 5;
 export const MAZE_ENEMY_TOTAL_LIVES = 5;
 export const MAZE_HERO_SPEED = 2.8; // cells per second
 export const MAZE_ENEMY_SPEED = 2.2;
-export const MAZE_AIRDROP_INTERVAL_MS = 90000;
-export const MAZE_RESPAWN_INVINCIBLE_MS = 3000;
+export const MAZE_MAX_ENEMIES = 15;
+export const MAZE_AIRDROP_INTERVAL_MS = 30000;
+export const MAZE_RESPAWN_INVINCIBLE_MS = 5000; // 3s→5s
 export const MAZE_ATTACK_RANGE = 2; // default attack range in cells
 export const MAZE_MINIMAP_CELL = 4;
 

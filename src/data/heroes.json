@@ -7,7 +7,7 @@
     "emoji": "🌾",
     "baseDeployCost": 65,
     "upgradeCostPerLevel": 50,
-    "maxHp": 220,
+    "maxHp": 5000,
     "combat": {
       "blocks": false,
       "attackDamage": 0,
@@ -106,7 +106,7 @@
     "emoji": "🍜",
     "baseDeployCost": 90,
     "upgradeCostPerLevel": 70,
-    "maxHp": 280,
+    "maxHp": 5000,
     "combat": {
       "blocks": false,
       "attackDamage": 0,
@@ -698,7 +698,7 @@
     "name": "卫青",
     "title": "大将军",
     "role": "general",
-    "emoji": "🛡️",
+    "emoji": "🐦",
     "baseDeployCost": 108,
     "upgradeCostPerLevel": 85,
     "maxHp": 1100,

@@ -442,7 +442,7 @@ export interface GameData {
 
 // ========== 武器系统 ==========
 
-export type WeaponQuality = 'white' | 'green' | 'blue' | 'purple' | 'orange' | 'gold';
+export type WeaponQuality = 'white' | 'green' | 'blue' | 'pink' | 'purple' | 'red' | 'gold' | 'darkgold' | 'epic' | 'legendary';
 export type WeaponType = 'melee' | 'ranged' | 'magic' | 'throwable' | 'armor' | 'special';
 
 export interface WeaponDef {
@@ -483,7 +483,7 @@ export interface WeaponDef {
   /** 特殊效果数值 */
   specialValue?: number;
   /** 主动技能（手榴弹、火箭筒等） */
-  activeSkill?: 'grenade' | 'rocket' | 'smoke' | 'flash' | 'mine' | 'lightning_strike' | 'freeze_all' | 'heal';
+  activeSkill?: 'grenade' | 'rocket' | 'smoke' | 'flash' | 'mine' | 'lightning_strike' | 'freeze_all' | 'heal' | 'sniper' | 'portal' | 'hook' | 'nuke';
   /** 主动技能使用次数 */
   activeUses?: number;
   /** 主动技能伤害 */
@@ -494,6 +494,10 @@ export interface WeaponDef {
   activeCooldownMs?: number;
   /** 是否为迷宫专属 */
   mazeOnly?: boolean;
+  /** 敌军专属传世武器（玩家不能捡不能拿，不掉落） */
+  enemyOnly?: boolean;
+  /** 英雄专属圣物 */
+  heroOnly?: boolean;
 }
 
 // ========== 迷宫模式 ==========
@@ -539,10 +543,18 @@ export interface MazeHeroUnit {
   maxLives: number;
   weaponId: string | null;
   armorId: string | null;
+  /** 所有武器（主武器 + 额外武器） */
+  allWeapons: string[];
+  /** 所有防具 */
+  allArmors: string[];
   movePath: { col: number; row: number }[];
   moveTimer: number;
   invincibleUntilMs: number;
   invisibleUntilMs: number;
+  activeWeaponSlots: Record<string, string>; // key: 'f'|'g'|'r'|'q', value: weaponId
+  customKeyBinds: Record<string, string>; // key like 'h', value like 'boomerang'
+  statuses: StatusEffect[];
+  skillCooldowns: Record<string, number>;
 }
 
 export interface MazeEnemyUnit {
@@ -557,11 +569,20 @@ export interface MazeEnemyUnit {
   attackIntervalMs: number;
   attackLeftMs: number;
   speed: number;
+  weaponId: string | null;
+  armorId: string | null;
   behavior: EnemyBehavior;
   movePath: { col: number; row: number }[];
   moveTimer: number;
   targetHeroUid: string | null;
   campTarget: { col: number; row: number } | null;
+  statuses: StatusEffect[];
+  skillCooldowns: Record<string, number>;
+  mechanic?: Record<string, number>;
+  allWeapons: string[];
+  allArmors: string[];
+  activeWeaponSlots: Record<string, string>;
+  customKeyBinds: Record<string, string>;
 }
 
 export type MazeEventType = 'collapse' | 'fog' | 'lightning' | 'boss' | 'lava' | 'undead';
@@ -594,7 +615,98 @@ export interface MazeState {
   pickingHeroes: boolean;
   availableHeroIds: string[];
   selectedMazeHeroes: string[];
+  /** 撤离点是否开启 */
+  extractionOpen: boolean;
+  /** 撤离点位置 */
+  extractionPos: { col: number; row: number } | null;
+  /** 补给站 */
+  supplyPoints: { col: number; row: number; used: boolean }[];
+  /** 已撤离英雄数 */
+  heroesExtracted: number;
+  /** 已撤离敌人数 */
+  enemiesExtracted: number;
   /** 战利品（通关后带回） */
   lootWeapons: string[];
   lootArmors: string[];
+  /** 主动技能冷却 */
+  activeCooldowns: Record<string, number>;
+  /** 瞄准模式 */
+  aimingMode: boolean;
+  /** 瞄准目标 */
+  aimTarget: { col: number; row: number } | null;
+  /** 敌军瞄准信息 */
+  enemyAim: { enemyUid: string; heroUid: string; targetCol: number; targetRow: number; startMs: number; weaponId: string }[];
+
+  /** 当前维度 'main' | 'realm' | 'gamble' */
+  dimension: 'main' | 'realm' | 'gamble';
+  /** 从哪个维度来的（回主世界用） */
+  returnPos: { col: number; row: number } | null;
+
+  /** 物资秘境 */
+  realmCells: MazeCell[][] | null;
+  realmItems: MazeItem[] | null;
+  realmEnemies: MazeEnemyUnit[] | null;
+
+  /** 赌撤离点 */
+  gambleCells: MazeCell[][] | null;
+  gambleExtractionPoints: { col: number; row: number; isReal: boolean; used: boolean }[] | null;
+
+  /** 传送门 */
+  portals: { type: 'realm' | 'gamble'; col: number; row: number; active: boolean }[];
+
+  /** 秘境中捡到的武器ID列表 */
+  realmLootedWeapons: string[];
+  /** 当前在子维度中的英雄uid */
+  activeHeroUid: string | null;
+  /** 秘境锁定的空投（回主世界时能拿） */
+  realmLockedAirdrop: { col: number; row: number; weaponIds: string[] } | null;
+
+  /** 按键绑定模式 */
+  bindingMode: boolean;
+  /** 正在等待绑定的武器ID */
+  bindingWeaponId: string | null;
+
+  /** 滚石陷阱 */
+  rollingRocks: { col: number; row: number; direction: 'down' | 'right'; progress: number; active: boolean }[];
+  /** 友军召唤物（鲁班机器人等） */
+  minions: AlliedMinion[];
+  /** 待激活敌军队列（60秒后分批释放） */
+  pendingEnemies: MazeEnemyUnit[];
+  /** 敌军出现倒计时 */
+  enemySpawnTimer: number;
+}
+
+// ========== 跑酷模式 ==========
+
+export interface ParkourPlayer {
+  x: number; y: number;
+  vx: number; vy: number;
+  hp: number; maxHp: number;
+  onGround: boolean; canDoubleJump: boolean;
+  heroId: string;
+}
+
+export type ParkourCellType = 'air' | 'ground' | 'wall' | 'spike' | 'pit' | 'lava' | 'water' | 'spring' | 'boost' | 'cloud' | 'apple_tree' | 'enemy' | 'poison_star' | 'pulse_ball' | 'lever' | 'side_spike' | 'chain' | 'flag_start' | 'flag_end' | 'restart_btn' | 'health_pack';
+
+export interface ParkourCell {
+  type: ParkourCellType;
+  leverCorrect?: boolean;
+  cloudGapSide?: 'left' | 'right';
+  pulseDir?: number;
+  pulseTimer?: number;
+  appleTimer?: number;
+  lavaTimer?: number;
+}
+
+export interface ParkourState {
+  phase: 'playing' | 'victory' | 'defeat';
+  player: ParkourPlayer;
+  map: ParkourCell[][];
+  cols: number; rows: number;
+  cameraX: number;
+  cameraY: number;
+  elapsedMs: number;
+  leversPulled: boolean[];
+  sideSpikeTriggered: boolean;
+  sideSpikeTimer: number;
 }

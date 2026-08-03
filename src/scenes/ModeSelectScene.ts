@@ -55,6 +55,8 @@ export class ModeSelectScene {
       { label: '🔀 反向·调试', desc: '全敌军+无限放+反向', color: 0xff8a80, mode: 'reverse_debug' },
       { label: '🏛️ 迷宫探索', desc: '1-2个英雄·A*寻路敌军·捡武器', color: 0x8d6e63, mode: 'maze' },
       { label: '🏛️ 迷宫·调试', desc: '全英雄+无限武器+迷宫', color: 0xa1887f, mode: 'maze_debug' },
+      { label: '🏃 跑酷', desc: '硬核跳跃·躲刺过坑·冲终点', color: 0x4caf50, mode: 'parkour' },
+      { label: '🏃 跑酷·调试', desc: '全英雄+跑酷', color: 0x81c784, mode: 'parkour_debug' },
     ];
 
     const cardH = 62; const gap = 6;

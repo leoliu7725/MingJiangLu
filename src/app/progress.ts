@@ -2,7 +2,7 @@ import type { HeroDef, OwnedHero, PlayerSave } from '../core/types.ts';
 import { MAX_HERO_LEVEL } from '../core/constants.ts';
 import { getHero, getLevelsInOrder, gameData } from '../data/loadData.ts';
 
-export type GameMode = 'standard' | 'debug' | 'fusion' | 'fusion_debug' | 'endless' | 'endless_debug' | 'speed' | 'speed_debug' | 'mirror' | 'mirror_debug' | 'reverse' | 'reverse_debug' | 'maze' | 'maze_debug';
+export type GameMode = 'standard' | 'debug' | 'fusion' | 'fusion_debug' | 'endless' | 'endless_debug' | 'speed' | 'speed_debug' | 'mirror' | 'mirror_debug' | 'reverse' | 'reverse_debug' | 'maze' | 'maze_debug' | 'parkour' | 'parkour_debug';
 
 const MODE_KEY = 'mingjianglu_game_mode';
 const STANDARD_SAVE_KEY = 'mingjianglu_save_standard_v3';
@@ -78,7 +78,7 @@ function migrateLegacySave(): void {
 export function loadGameMode(): GameMode {
   try {
     const raw = localStorage.getItem(MODE_KEY);
-    const validModes: GameMode[] = ['standard','debug','fusion','fusion_debug','endless','endless_debug','speed','speed_debug','mirror','mirror_debug','reverse','reverse_debug','maze','maze_debug'];
+    const validModes: GameMode[] = ['standard','debug','fusion','fusion_debug','endless','endless_debug','speed','speed_debug','mirror','mirror_debug','reverse','reverse_debug','maze','maze_debug','parkour','parkour_debug'];
     currentMode = validModes.includes(raw as GameMode) ? raw as GameMode : 'standard';
   } catch {
     currentMode = 'standard';

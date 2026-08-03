@@ -7,6 +7,7 @@ import { GardenScene } from './scenes/GardenScene.ts';
 import { createBattleApp } from './scenes/BattleScene.ts';
 import { createMazeApp } from './scenes/MazeScene.ts';
 import { createMazeState } from './systems/MazeSystem.ts';
+import { createParkourApp } from './scenes/ParkourScene.ts';
 import { createPixiApp, mountStage } from './app/ui.ts';
 import {
   loadSave,
@@ -89,6 +90,8 @@ async function showMenuScene(name: SceneName, levelId?: string): Promise<void> {
           const mode = getGameMode();
           if (mode === 'maze' || mode === 'maze_debug') {
             void showMenuScene('loadout', 'maze');
+          } else if (mode === 'parkour' || mode === 'parkour_debug') {
+            void showMenuScene('loadout', 'parkour');
           } else {
             void showMenuScene('levels');
           }
@@ -140,8 +143,11 @@ async function showMenuScene(name: SceneName, levelId?: string): Promise<void> {
       }
       // 迷宫模式用合成关卡
       const isMaze = lid === 'maze';
+      const isParkour = lid === 'parkour';
       const level = isMaze
-        ? { id: 'maze', name: '迷宫探索', order: 0, description: '', rewardSilver: 200, unlockHeroId: undefined, recommendedLevel: 1, startingBattleFunds: 0, maxSquadSize: 2, waveSetId: '', durationMs: 99999999, barrier: { sealHp: 0, barriersLeft: 0 } }
+        ? { id: 'maze', name: '迷宫探索', order: 0, description: '', rewardSilver: 200, unlockHeroId: undefined, recommendedLevel: 1, startingBattleFunds: 0, maxSquadSize: 3, waveSetId: '', durationMs: 99999999, barrier: { sealHp: 0, barriersLeft: 0 } }
+        : isParkour
+        ? { id: 'parkour', name: '跑酷', order: 0, description: '', rewardSilver: 0, unlockHeroId: undefined, recommendedLevel: 1, startingBattleFunds: 0, maxSquadSize: 1, waveSetId: '', durationMs: 99999999, barrier: { sealHp: 0, barriersLeft: 0 } }
         : gameData.levels[lid]!;
       loadoutScene = new LoadoutScene(
         lid,
@@ -150,11 +156,13 @@ async function showMenuScene(name: SceneName, levelId?: string): Promise<void> {
         (squad) => {
           if (isMaze) {
             void startMaze(squad);
+          } else if (isParkour) {
+            void startParkour(squad);
           } else {
             void startBattle(lid, squad);
           }
         },
-        () => void showMenuScene(isMaze ? 'home' : 'levels'),
+        () => void showMenuScene(isMaze || isParkour ? 'home' : 'levels'),
       );
       if (menuApp.canvas) loadoutScene.attachWheel(menuApp.canvas);
       container = loadoutScene.container;
@@ -245,19 +253,45 @@ async function startMaze(squad: string[]): Promise<void> {
 
   const heroLevels = heroLevelsMap(save);
   const state = createMazeState(squad, heroLevels, gameData);
+  console.log('[Maze] State created, heroes:', state.heroes.length, 'enemies:', state.enemies.length, 'phase:', state.phase);
 
-  const { destroy } = await createMazeApp(
-    appRoot,
-    state,
-    () => {
-      destroy();
-      void showMenuScene('home');
-    },
-    () => {
-      destroy();
-      void showMenuScene('home');
-    },
-  );
+  try {
+    const { destroy } = await createMazeApp(
+      appRoot,
+      state,
+      () => { destroy(); void showMenuScene('home'); },
+      () => { destroy(); void showMenuScene('home'); },
+    );
+    battleDestroy = destroy;
+    console.log('[Maze] Maze app created successfully');
+  } catch (e) {
+    console.error('[Maze] Failed:', e);
+    void showMenuScene('home');
+  }
+}
+
+async function startParkour(squad: string[]): Promise<void> {
+  if (menuApp) {
+    menuApp.ticker.stop();
+    menuApp.destroy(true);
+    menuApp = null;
+  }
+
+  const heroId = squad[0]!;
+
+  try {
+    const { destroy } = await createParkourApp(
+      appRoot,
+      heroId,
+      () => { destroy(); void showMenuScene('home'); },
+      () => { destroy(); void showMenuScene('home'); },
+    );
+    battleDestroy = destroy;
+    console.log('[Parkour] Parkour app created successfully');
+  } catch (e) {
+    console.error('[Parkour] Failed:', e);
+    void showMenuScene('home');
+  }
 }
 
 void showMenuScene('mode');
